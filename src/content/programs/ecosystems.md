@@ -12,11 +12,11 @@ resources:
   url: "https://ecosyste.ms"
 ---
 
-[ecosyste.ms](https://ecosyste.ms) is the world's largest public-access source of
-data on Open Source software. It holds data on 16.6 million packages, 357 million repositories, and 25.8
-billion dependency edges, enabling it to know which packages are most critical to society, who maintains them,
-and how well they're able to handle the pressures placed upon them. Its users have included Microsoft, the
-Linux Foundation, the Chan Zuckerberg Initiative, and the Sovereign Tech Agency.
+[ecosyste.ms](https://ecosyste.ms) is the world's largest public-access dataset on Open Source software. It holds data
+on 16.6 million packages, 357 million repositories, and 25.8 billion dependency edges, enabling it to know which
+packages are most critical to society, who maintains them, and how well they're able to handle the pressures placed upon
+them. Its users have included Microsoft, the Linux Foundation, the Chan Zuckerberg Initiative, and the Sovereign Tech
+Agency.
 
 Despite this, ecosyste.ms is currently supported by very little funding from a single-digit number of
 commercial clients.
@@ -38,8 +38,8 @@ develop features to enable policymakers and security researchers worldwide to do
     <h4>Helping funders reach maintainers</h4>
     <div>
       <a href="https://funds.ecosyste.ms/" target="_blank">ecosyste.ms Funds</a> already allows companies to
-      fund OSS they depend on. We aim to expand this service to donors to give to custom funds,
-      increasing the number of maintainers receiving financial support.
+      fund OSS they depend on. We aim to expand this service to enable donors to give to custom funds, increasing the
+      number of maintainers receiving financial support.
     </div>
   </div>
   <div class="program__feature">
