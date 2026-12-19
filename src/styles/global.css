@@ -323,13 +323,24 @@ h1, h2, h3, h4, h5, h6 {
     margin-top: 0;
   }
 }
+h1, h2, h3, h4, h5, h6 {
+  & + h1, & + h2, & + h3, & + h4, & + h5, & + h6 {
+    margin-top: 10px;
+  }
+}
 h3, h4, h5, h6 {
   font-size: var(--font-size-m);
   line-height: var(--line-height-m);
 }
-h1, h2, h3, h4, h5, h6 {
-  & + h1, & + h2, & + h3, & + h4, & + h5, & + h6 {
-    margin-top: 10px;
+.prose {
+  h3 {
+    font-size: var(--font-size-l);
+    line-height: var(--line-height-l);
+  }
+  h3, h4 {
+    font-variant-caps: small-caps;
+    font-feature-settings: "smcp";
+    text-transform: lowercase;
   }
 }
 
@@ -344,6 +355,16 @@ ul, ol {
       margin-top: 0;
     }
   }
+}
+/*
+  HACK: Normally we would do this with something like `ul.bibliography`, but this would mean that we would have to write
+  the `<ul>` element as HTML in the Markdown, including all of the stuff inside the `<ul>` like links, which is
+  annoying. But we currently only have a bibliography after a heading with `id="references"`, so this works fine. But it
+  will probably have to be amended for future usage.
+*/
+h2#references + ul {
+  list-style: none;
+  text-indent: -50px;
 }
 
 pre, code {
@@ -427,7 +448,7 @@ figure {
 
 blockquote {
   margin: 0;
-  margin-block: 40px;
+  margin-block: 25px;
   padding-left: 20px;
   border-left: 1px solid var(--color-text);
   font-size: var(--font-size-m);
