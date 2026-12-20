@@ -17,19 +17,19 @@ want to call a C library from languages like Python, JavaScript or Rust.
 In this situation, the library you're calling is a _binary dependency_ of your program.
 
 For example, under the hood, Python's
-{{< link href="https://numpy.org/" class="suplink" target="_blank" >}}NumPy{{< /link >}}
+<a href="https://numpy.org/" class="suplink" target="_blank">NumPy</a>
 library calls functions from C library
-{{< link href="https://github.com/OpenMathLib/OpenBLAS" class="suplink" target="_blank" >}}OpenBLAS{{< /link >}}
+<a href="https://github.com/OpenMathLib/OpenBLAS" class="suplink" target="_blank">OpenBLAS</a>
 to do some of its computation.
 
 Binary dependencies are interesting because they most frequently occur as
 <em>
-{{< link href="https://www.endorlabs.com/learn/dependency-resolution-in-python-beware-the-phantom-dependency" class="suplink" target="_blank" >}}phantom dependencies{{< /link >}} —
+<a href="https://www.endorlabs.com/learn/dependency-resolution-in-python-beware-the-phantom-dependency" class="suplink" target="_blank">phantom dependencies</a> —
 </em>
 dependencies that we don't know about, because they are never recorded in a place such as a
-{{< link href="https://nesbitt.io/2026/01/13/package-manager-glossary.html#manifest" class="suplink" target="_blank" >}}package manifest{{< /link >}}.
+<a href="https://nesbitt.io/2026/01/13/package-manager-glossary.html#manifest" class="suplink" target="_blank">package manifest</a>.
 This has serious implications for security, and for the
-{{< link href="https://openpath.quest/2024/the-open-source-sustainability-crisis/" class="suplink" target="_blank" >}}financial sustainability{{< /link >}}
+<a href="https://openpath.quest/2024/the-open-source-sustainability-crisis/" class="suplink" target="_blank">financial sustainability</a>
 of Open Source. I've spoken about these topics
 [at FOSDEM 2026](https://fosdem.org/2026/schedule/event/7NQJNU-binary_dependencies_identifying_the_hidden_packages_we_all_depend_on/),
 and you can learn more about this in
@@ -57,7 +57,7 @@ But for now, let's start with the basic ideas.
 ## General Principles
 
 Say you have a precompiled
-{{< link href="https://developer.ibm.com/tutorials/l-dynamic-libraries/" class="suplink" target="_blank" >}}dynamic library{{< /link >}},
+<a href="https://developer.ibm.com/tutorials/l-dynamic-libraries/" class="suplink" target="_blank">dynamic library</a>,
 originally written in C, in a file called `c_lib.so`. How can we reach into this file, find the function we want to
 call, and actually run the code inside it? Let's start by looking at the general steps any solution must cover.
 
@@ -93,7 +93,7 @@ Putting this together, we'll need a signature approximately like this:
 This is where the complications start. The C function we're calling takes a string as its first argument. C strings are
 represented as null-terminated character arrays. However, strings in our host language might be represented differently
 — maybe a struct containing (1) a pointer to some bytes, (2) a length, and (3) a capacity, like
-{{< link href="https://doc.rust-lang.org/std/string/struct.String.html#representation" class="suplink" target="_blank" >}}in Rust{{< /link >}}.
+<a href="https://doc.rust-lang.org/std/string/struct.String.html#representation" class="suplink" target="_blank">in Rust</a>.
 
 So we might need to take some of the arguments we intend to pass to the function, then convert them to the appropriate C
 types, so that the function we're calling receives its data in its expected format. For example:
@@ -119,17 +119,17 @@ architecture. Fortunately, we know the number of arguments and their types, as w
 that's all the information we need.
 
 So we can follow our platform's
-{{< link href="https://en.wikipedia.org/wiki/Calling_convention" class="suplink" target="_blank" >}}calling convention{{< /link >}}
+<a href="https://en.wikipedia.org/wiki/Calling_convention" class="suplink" target="_blank">calling convention</a>
 to put the appropriate arguments in the appropriate CPU registers, and get the returned value out of the appropriate
 register. Of course, we won't need to do this manually, but let's consider what the result might look like.
 
 I'm using Linux on an x86_64 machine, so I need to follow the
-{{< link href="https://en.wikipedia.org/wiki/X86_calling_conventions#System_V_AMD64_ABI" class="suplink" target="_blank" >}}System V ABI{{< /link >}},
+<a href="https://en.wikipedia.org/wiki/X86_calling_conventions#System_V_AMD64_ABI" class="suplink" target="_blank">System V ABI</a>,
 which means that I will put my arguments into registers `rdi`, `rsi` and `rdx` (in that order), and I'll get my return
 value in register `rax`.
 
 In
-{{< link href="https://en.wikipedia.org/wiki/X86_assembly_language" class="suplink" target="_blank" >}}x86 assembly language{{< /link >}},
+<a href="https://en.wikipedia.org/wiki/X86_assembly_language" class="suplink" target="_blank">x86 assembly language</a>,
 this would look something vaguely like:
 
 <div class="alert">
@@ -156,37 +156,37 @@ call.
 </figure>
 
 Are you writing your code in a compiled language like Rust? If so, you can take advantage of the first method, which is
-the simplest because of the help you get from your operating system's {{< link
-href="https://en.wikipedia.org/wiki/Kernel_(operating_system)" class="suplink" target="_blank" >}}kernel{{< /link >}} —
+the simplest because of the help you get from your operating system's <a
+href="https://en.wikipedia.org/wiki/Kernel_(operating_system)" class="suplink" target="_blank">kernel</a> —
 _dynamic linking_.
 
 When using
-{{< link href="https://developer.ibm.com/tutorials/l-dynamic-libraries/#dynamic-linking-with-linux0" class="suplink" target="_blank" >}}dynamic linking{{< /link >}},
+<a href="https://developer.ibm.com/tutorials/l-dynamic-libraries/#dynamic-linking-with-linux0" class="suplink" target="_blank">dynamic linking</a>,
 your compiler will insert calls to the C function `foo()` just like any other function call. Here's the catch, though —
 that function will remain undefined. On execution, the kernel will see that the function is undefined, and use the
 runtime dynamic linker to attempt to find the function's definition within the dynamic libraries specified as being
 required by the program during compilation.
 
 The linker will know how to find the `c_lib.so` file in
-{{< link href="https://man7.org/linux/man-pages/man8/ld.so.8.html" class="suplink" target="_blank" >}}standard operating system paths{{< /link >}}
+<a href="https://man7.org/linux/man-pages/man8/ld.so.8.html" class="suplink" target="_blank">standard operating system paths</a>
 for dynamic libraries such as `/usr/local/lib/`. This means that it's enough to just specify the dynamic library's
 filename.
 
 Do note, though, that we never specify which symbols are found in which libraries — so we never say that `foo` can be
 found in `c_lib.so`. The kernel will just search all the dynamic libraries our program depends on to find our desired
 symbol, and take the
-{{< link href="https://stackoverflow.com/a/58028619" class="suplink" target="_blank" >}}first definition{{< /link >}}.
+<a href="https://stackoverflow.com/a/58028619" class="suplink" target="_blank">first definition</a>.
 
 ---
 
 Here's a more in-depth look at what the linker is doing. Let's say I compile a program that uses `curl_easy_init()` from
-{{< link href="https://curl.se/libcurl/" class="suplink" target="_blank" >}}CURL's{{< /link >}}
+<a href="https://curl.se/libcurl/" class="suplink" target="_blank">CURL's</a>
 `libcurl.so`, which you almost certainly have on your computer. Of course, when compiling, I'll use the `-lcurl` flag,
 to specify that my program depends on `libcurl`.
 
 It doesn't really matter what language we write this program in, as long as we can compile it to a binary. Because I'm
 on Linux, the compiler outputs an
-{{< link href="https://en.wikipedia.org/wiki/Executable_and_Linkable_Format" class="suplink" target="_blank" >}}ELF executable{{< /link >}}
+<a href="https://en.wikipedia.org/wiki/Executable_and_Linkable_Format" class="suplink" target="_blank">ELF executable</a>
 that I've called `myprog.bin`.
 
 If we use `ldd` to inspect which dynamic libraries our program depends on, we can see that it does indeed depend on
@@ -329,7 +329,7 @@ approach isn't helpful.
 Are you calling C code from an interpreted language, like Python, Ruby or JavaScript? If so, dynamic linking is not an
 option. The alternative approach that is easiest to understand is _dynamic loading_.
 
-{{< link href="https://developer.ibm.com/tutorials/l-dynamic-libraries/#dynamic-loading-with-linux1" class="suplink" target="_blank" >}}Dynamic loading{{< /link >}}
+<a href="https://developer.ibm.com/tutorials/l-dynamic-libraries/#dynamic-loading-with-linux1" class="suplink" target="_blank">Dynamic loading</a>
 is fundamentally similar to dynamic linking. The main difference is that, because our code is not being compiled, we
 need our linking to happen at runtime, so we can't take advantage of all of the information the compiler baked into our
 binary in the “dynamic linking” section — since there's no compiler!
@@ -342,7 +342,7 @@ The first things we need to do when doing dynamic loading are to locate the dyna
 symbol within it.
 
 Fortunately, Linux's helpful
-{{< link href="https://www.man7.org/linux/man-pages/man3/dlopen.3.html" class="suplink" target="_blank" >}}libdl{{< /link >}},
+<a href="https://www.man7.org/linux/man-pages/man3/dlopen.3.html" class="suplink" target="_blank">libdl</a>,
 which has equivalents in other operating systems, allows us to do both of these tasks:
 
 ```
@@ -375,7 +375,7 @@ processor architecture, putting our arguments in `rdi`, `rsi` and `rdx` wouldn't
 need to use other registers.
 
 Without the compiler, we don't know how to do this. But fortunately, there's a library that does —
-{{< link href="https://github.com/libffi/libffi" class="suplink" target="_blank" >}}libffi{{< /link >}}.
+<a href="https://github.com/libffi/libffi" class="suplink" target="_blank">libffi</a>.
 
 Because we can't call into our `c_lib.so` directly, we can call into libffi first. libffi will then know how to call
 `c_lib.so` with the appropriate calling conventions. Neat!
@@ -536,10 +536,10 @@ To achieve this, we can use _extension modules_. Extension modules are C program
 host language. So a Python extension module is a C program that knows how to construct Python data structures. Extension
 modules gain this ability by including some C definitions provided by the language creators, such as:
 
-* {{< link href="https://github.com/python/cpython/blob/main/Include/Python.h" class="suplink" target="_blank" >}}<code>Python.h</code>{{< /link >}}
-or {{< link href="https://hpyproject.org/" class="suplink" target="_blank" >}}<code>hpy.h</code>{{< /link >}}
-* {{< link href="https://github.com/ruby/ruby/blob/master/include/ruby/ruby.h" class="suplink" target="_blank" >}}<code>ruby.h</code>{{< /link >}}
-* {{< link href="https://github.com/nodejs/node/blob/main/src/node.h" class="suplink" target="_blank" >}}<code>node.h</code>{{< /link >}}.
+* <a href="https://github.com/python/cpython/blob/main/Include/Python.h" class="suplink" target="_blank"><code>Python.h</code></a>
+or <a href="https://hpyproject.org/" class="suplink" target="_blank"><code>hpy.h</code></a>
+* <a href="https://github.com/ruby/ruby/blob/master/include/ruby/ruby.h" class="suplink" target="_blank"><code>ruby.h</code></a>
+* <a href="https://github.com/nodejs/node/blob/main/src/node.h" class="suplink" target="_blank"><code>node.h</code></a>.
 
 Of course, we still need to call our extension module's C code from our host language. But because we're writing both
 the host (eg Python) code, and the extension module's code, we can use whatever calling mechanism is most convenient for
@@ -556,9 +556,9 @@ modules. This is really convenient.
 
 Extension modules are available via:
 
-* {{< link href="https://docs.python.org/3/extending/extending.html" class="suplink" target="_blank" >}}Python's extension modules{{< /link >}},
-* {{< link href="https://docs.ruby-lang.org/en/master/extension_rdoc.html" class="suplink" target="_blank" >}}Ruby's extension libraries{{< /link >}}, and
-* {{< link href="https://nodejs.org/api/addons.html" class="suplink" target="_blank" >}}Node.js's C++ addons{{< /link >}}.
+* <a href="https://docs.python.org/3/extending/extending.html" class="suplink" target="_blank">Python's extension modules</a>,
+* <a href="https://docs.ruby-lang.org/en/master/extension_rdoc.html" class="suplink" target="_blank">Ruby's extension libraries</a>, and
+* <a href="https://nodejs.org/api/addons.html" class="suplink" target="_blank">Node.js's C++ addons</a>.
 
 In Python, an extension module might look vaguely like this:
 
