@@ -535,6 +535,9 @@ details {
     cursor: pointer;
     font-style: italic;
   }
+  blockquote {
+    font-style: italic;
+  }
 }
 
 .page-intro, .page-title {
