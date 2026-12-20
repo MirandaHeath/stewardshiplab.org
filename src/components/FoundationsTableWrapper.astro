@@ -2,9 +2,22 @@
 import FoundationsTable from './FoundationsTable.vue';
 import { getPropublicaInfo } from '../utils/propublica.ts';
 
-const allOrgs = (await getPropublicaInfo()).filter((d) => d.name.length > 0);
+// const allOrgs = (await getPropublicaInfo()).filter((d) => d.name.length > 0);
 ---
 
 <div>
-  <FoundationsTable client:idle allOrgs={allOrgs} />
+  <!-- <FoundationsTable client:idle allOrgs={allOrgs} /> -->
+  <div class="container">
+    <div class="alert">
+      <h2>Data temporarily unavailable</h2>
+      <p>
+        ProPublica has begun to restrict scraping, and the ProPublica API does not include all the data they have on
+        organisations, so we are temporarily unable to show you the table that is normally on this page.
+      </p>
+      <p>
+        We've gotten in touch with ProPublica to ask them to expose more data in their API, so that we can bring this
+        page back.
+      </p>
+    </div>
+  </div>
 </div>
