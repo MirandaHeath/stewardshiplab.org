@@ -173,9 +173,13 @@ body, button, input, textarea {
   display: none !important;
 }
 
-.page-container:has(.foundations-table) {
-  .squiggles {
-    display: none;
+.page-container {
+  position: relative;
+  overflow-x: hidden;
+  &:has(.prose-fullwidth-container) {
+    .squiggle--a, .squiggle--b {
+      display: none;
+    }
   }
 }
 
@@ -198,7 +202,7 @@ body, button, input, textarea {
     width: 12vw;
     height: 12vw;
     top: 20vh;
-    right: -3vw;
+    left: 91vw;
   }
   &.squiggle--b {
     width: 4vw;

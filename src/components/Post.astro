@@ -104,7 +104,7 @@ if (post.category in POST_CATEGORIES) {
       </figure>
     )}
   </div>
-  <div class={!post.fullWidthLayout && "container"}>
+  <div class={post.fullWidthLayout && "prose-fullwidth-container" || "container"}>
     <div class="prose">
       <slot />
     </div>
