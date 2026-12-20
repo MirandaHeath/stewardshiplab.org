@@ -1,5 +1,5 @@
 ---
-import { type CollectionEntry, getCollection, render } from 'astro:content';
+import { type CollectionEntry, getCollection } from 'astro:content';
 import MainLayout from '../../layouts/MainLayout.astro';
 import Post from '../../components/Post.astro';
 
@@ -13,9 +13,7 @@ export async function getStaticPaths() {
 type Props = CollectionEntry<'news'>;
 
 const entry = Astro.props;
-const { Content } = await render(entry);
 const post = entry.data;
-post.id = entry.id;
 ---
 
 <MainLayout
@@ -26,12 +24,11 @@ post.id = entry.id;
 >
   <div class="pagepad">
     <Post
+      entry={entry}
       post={post}
       type="news"
       breadcrumbUrl="/news"
       breadcrumbText="← All news"
-    >
-      <Content />
-    </Post>
+    ></Post>
   </div>
 </MainLayout>

@@ -1,15 +1,17 @@
 ---
+import { render } from 'astro:content';
 import { formatDate, formatDateTime } from '../utils/format.ts';
 import { PEOPLE, POST_CATEGORIES } from '../data/content.ts';
 
 interface Props {
+  entry: object;
   post: object;
   type: string;
   breadcrumbUrl: string;
   breadcrumbText: boolean;
 }
 
-let { post, type, breadcrumbUrl, breadcrumbText } = Astro.props;
+let { entry, post, type, breadcrumbUrl, breadcrumbText } = Astro.props;
 
 const haveMetadata = post.authors || post.editor || post.date || post.location ||
   (post.canonicalWebsiteName && post.canonicalUrl) || post.venue;
@@ -18,6 +20,8 @@ let postCategoryName = undefined;
 if (post.category in POST_CATEGORIES) {
   postCategoryName = POST_CATEGORIES[post.category].name;
 }
+
+const { Content } = await render(entry);
 ---
 
 <div>
@@ -104,16 +108,43 @@ if (post.category in POST_CATEGORIES) {
       </figure>
     )}
   </div>
-  <div class={post.fullWidthLayout && "prose-fullwidth-container" || "container"}>
-    <div class="prose">
-      <slot />
+  {post.fullWidthLayout && (
+    <div class="prose prose-fullwidth">
+      <Content />
     </div>
-    {post.llmDisclaimer && (
-      <p class="llm-disclaimer">
-        Written by humans, not LLMs.
-      </p>
-    )}
-  </div>
+  ) || (
+    <div class="prose-container">
+      <div class="prose-sidebar prose-sidebar__left">
+        {post.useToc && (
+          <div class="prose-toc">
+            <!-- TODO: Generate from Markdown (get each `<h2>`) -->
+            <ul>
+              <li><a class="plain-link" href="#introduction">Introduction</a></li>
+              <li><a class="plain-link" href="#methodology">Methodology</a></li>
+              <li><a class="plain-link" href="#1-feeling-the-pressure">1. Feeling the Pressure</a></li>
+              <li><a class="plain-link" href="#2-the-changing-nature-of-work">2. The Changing Nature of Work</a></li>
+              <li><a class="plain-link" href="#3-the-changing-nature-of-free-time">3. The Changing Nature of Free Time</a></li>
+              <li><a class="plain-link" href="#4-identity-meaning-and-value">4. Identity, Meaning and Value</a></li>
+              <li><a class="plain-link" href="#5-working-with-less-friction">5. Working With Less Friction</a></li>
+              <li><a class="plain-link" href="#6-attention-and-focus">6. Attention and Focus</a></li>
+              <li><a class="plain-link" href="#7-instability-and-insecurity">7. Instability and Insecurity</a></li>
+              <li><a class="plain-link" href="#discussion">Discussion</a></li>
+              <li><a class="plain-link" href="#references">References</a></li>
+            </ul>
+          </div>
+        )}
+      </div>
+      <div class="prose container">
+        <Content />
+        {post.llmDisclaimer && (
+          <p class="llm-disclaimer">
+            Written by humans, not LLMs.
+          </p>
+        )}
+      </div>
+      <div class="prose-sidebar prose-sidebar__right"></div>
+    </div>
+  )}
   {post.ctaText && post.ctaAction && post.ctaLink && (
     <div class="container">
       <div class="cta">

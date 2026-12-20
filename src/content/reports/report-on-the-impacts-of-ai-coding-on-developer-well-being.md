@@ -7,7 +7,10 @@ description: "An analysis of nearly 1,000 developers' thoughts and feelings on h
 featured: true
 featuredOnHomepage: true
 hidden: true
+useToc: true
 ---
+
+<h2 id="introduction" class="visually-hidden">Introduction</h2>
 
 This report is a summary of developers’ testimony on the impact of AI coding on their mental well-being, and what needs to be done differently to protect it.
 

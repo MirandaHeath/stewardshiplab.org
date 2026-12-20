@@ -21,6 +21,7 @@ const postSchema = z.object({
   venue: z.string().optional(),
   venueUrl: z.string().optional(),
   hidden: z.boolean().optional(),
+  useToc: z.boolean().optional(),
   embargoReleaseTime: z.iso.date().optional(),
   ctaText: z.string().optional(),
   ctaAction: z.string().optional(),

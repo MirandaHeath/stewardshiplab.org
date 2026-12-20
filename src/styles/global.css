@@ -103,7 +103,7 @@
   --color-light-blue: #e2d9df;
 
   --font-size-xs: 14px;
-  --font-size-s-mono: 16px; /* only for Fragment Mono */
+  --font-size-s-alt: 16px; /* only for Fragment Mono, and for caps */
   --font-size-s: 17px;
   --font-size-m: 19px;
   --font-size-l: 25px;
@@ -160,7 +160,6 @@ body {
   margin: 0;
   background: var(--color-beige);
   color: var(--color-text);
-  overflow-x: hidden;
 }
 body, button, input, textarea {
   font-size: var(--font-size-m);
@@ -175,9 +174,16 @@ body, button, input, textarea {
 
 .page-container {
   position: relative;
-  overflow-x: hidden;
-  &:has(.prose-fullwidth-container) {
+  overflow-x: clip;
+  &:has(.prose-fullwidth) {
+    /* Remove both main squiggles when we're on a full-width post layout */
     .squiggle--a, .squiggle--b {
+      display: none;
+    }
+  }
+  &:has(.prose-toc) {
+    /* Remove the left main squiggle when we have a table of contents */
+    .squiggle--b {
       display: none;
     }
   }
@@ -331,17 +337,6 @@ h1, h2, h3, h4, h5, h6 {
 h3, h4, h5, h6 {
   font-size: var(--font-size-m);
   line-height: var(--line-height-m);
-}
-.prose {
-  h3 {
-    font-size: var(--font-size-l);
-    line-height: var(--line-height-l);
-  }
-  h3, h4 {
-    font-variant-caps: small-caps;
-    font-feature-settings: "smcp";
-    text-transform: lowercase;
-  }
 }
 
 ul, ol {
@@ -600,11 +595,9 @@ p {
   margin: 0;
   margin-block: 15px;
 }
-
-p:first-child {
+p:first-child, .visually-hidden + p {
   margin-block-start: 0;
 }
-
 p:last-child {
   margin-block-end: 0;
 }
@@ -1078,7 +1071,7 @@ section {
     align-items: center;
     justify-content: space-between;
     font-family: var(--font-family-mono);
-    font-size: var(--font-size-s-mono);
+    font-size: var(--font-size-s-alt);
     line-height: var(--line-height-s-mono);
     font-variant-numeric: slashed-zero;
     @media (max-width: 800px) {
@@ -1153,5 +1146,55 @@ section {
 a.program {
   &:hover {
     box-shadow: 0 0 1px 3px rgba(255, 255, 255, 0.4);
+  }
+}
+
+.prose-container {
+  display: grid;
+  grid-template-columns: 1fr 1000px 1fr;
+  @media (max-width: 1620px) {
+    display: block;
+    .prose-sidebar {
+      display: none;
+    }
+  }
+  .prose-toc {
+    position: sticky;
+    inset-block-start: 20px;
+    z-index: 20;
+    align-self: start;
+    justify-self: end;
+    padding-right: 40px;
+    text-align: right;
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      li {
+        margin: 0;
+        a {
+          display: inline-block;
+          padding-inline: 5px;
+          background: rgb(from var(--color-beige) r g b / 93%);
+          border-radius: var(--border-radius-s);
+          font-size: var(--font-size-s-alt);
+          line-height: var(--line-height-s-mono);
+          font-variant-caps: small-caps;
+          font-feature-settings: "smcp";
+          text-transform: lowercase;
+        }
+      }
+    }
+  }
+  .prose {
+    h3 {
+      font-size: var(--font-size-l);
+      line-height: var(--line-height-l);
+    }
+    h3, h4 {
+      font-variant-caps: small-caps;
+      font-feature-settings: "smcp";
+      text-transform: lowercase;
+    }
   }
 }
