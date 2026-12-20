@@ -93,41 +93,41 @@ Many respondents reported *explicit pressure* from management to use AI in their
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'My company is forcing me to use AI, I don't want to use it
+         My company is forcing me to use AI, I don't want to use it
          because it's making me a worse engineer - I no longer have any
-         pride in what I build.'
+         pride in what I build.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I base my work on usage metrics, feeling the need to use AI
+         I base my work on usage metrics, feeling the need to use AI
          when my usage is behind the current weekly window, and dreading
-         having to pause if I go over.'
+         having to pause if I go over.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Pressure at work is increasing drastically because of
+         Pressure at work is increasing drastically because of
          executives mandating different ways of working for engineers,
-         which is causing my stress and mental health to worsen.'
+         which is causing my stress and mental health to worsen.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'The pressure from my employer and clients to use AI to get the
+         The pressure from my employer and clients to use AI to get the
          supposed productivity gains has increased to a point where I
-         don't want to wake up and stay in bed all day.'
+         don't want to wake up and stay in bed all day.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Pressure at work from leadership is still sooooo high though.
-         My company is going "AI first" which means the goal is for AI to
+         Pressure at work from leadership is still sooooo high though.
+         My company is going “AI first” which means the goal is for AI to
          take the first pass on all tasks first and then you clean up the
          slop. And I fear that my healthy attitude towards AI is actually
          a negative on my own career in the eyes of my company. We need
          more conversations about healthy boundaries and how hard
-         engineers are being pushed because of AI.'
+         engineers are being pushed because of AI.
       </p>
    </blockquote>
 </details>
@@ -140,62 +140,62 @@ They also commonly felt *implicit pressure* to use AI — like they had litt
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'My management knows I use AI and seems to expect more from me
+         My management knows I use AI and seems to expect more from me
          because of it. I've even had other employees' problems passed to
-         me by them with comments like, "Just ask your AI, we have a
-         deadline to meet." I personally pay for the AI tools I use, so
-         that adds more stress there too.'
+         me by them with comments like, “Just ask your AI, we have a
+         deadline to meet.” I personally pay for the AI tools I use, so
+         that adds more stress there too.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I hate relying on AI so much, but I'm basically forced to use
+         I hate relying on AI so much, but I'm basically forced to use
          it or else I won't produce as much (or as quickly) at my day
          job. The company has done a couple layoff rounds this year, so I
-         can't slow down without risking my employment.'
+         can't slow down without risking my employment.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'AI, which is mandatory to use for me as I'd otherwise fall into
+         AI, which is mandatory to use for me as I'd otherwise fall into
          the 'low performer' category, took away what made my job
          enjoyable in the first place. I get more done, even produce less
          bugs, but my job turned from 'problem solving' to 'relaying
-         instructions.'
+         instructions.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I'm extremely conflicted on using AI morally but I cannot
+         I'm extremely conflicted on using AI morally but I cannot
          dispute the productivity gains, and it's for the sake of my
          career that I continue using it. Admittedly it has been a lot of
          fun in ways I didn't expect, but it's been an internal dilemma.
          I still code by hand in side projects that I have no intent of
          making money on because it's always been a fun hobby, but for
-         anything making money, you pretty much have to use AI.'
+         anything making money, you pretty much have to use AI.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I think the most frustrating emotional aspect is that I feel
+         I think the most frustrating emotional aspect is that I feel
          immense peer pressure to use them, truly more than anything else
-         in my entire life, even if they are not very good.'
+         in my entire life, even if they are not very good.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I think you might have left off something about 'is seeing
+         I think you might have left off something about 'is seeing
          everyone around you talk about their 200 subagent requests
-         making you feel like you need to do more?'
+         making you feel like you need to do more?
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I think I feel more anxious and overwhelmed. I feel like I
+         I think I feel more anxious and overwhelmed. I feel like I
          can't keep up with everything and that I'm falling behind most
          folks who can run multiple agents simultaneously. I struggle
          with chronic depression and I feel like it's gotten worse since
-         AI.'
+         AI.
       </p>
    </blockquote>
 </details>
@@ -208,69 +208,69 @@ The **fear of missing out** or being left behind also left developers feeling *p
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I feel like there's pressure now to be using AI in innovative
+         I feel like there's pressure now to be using AI in innovative
          ways vs previous years where I'd just adapt my workflow to what
          actually seemed helpful. (i.e. years ago, I'd start using a tool
-         if i wanted to. Now I'm supposed to invent the future).'
+         if i wanted to. Now I'm supposed to invent the future).
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Sometimes I just want everything to stop, but I don't want to
+         Sometimes I just want everything to stop, but I don't want to
          fall behind. It's just constant updates everyday. Everyday
-         something is happening and you don't want to miss anything out.'
+         something is happening and you don't want to miss anything out.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Constantly overwhelmed by new things and FOMO when colleagues
-         are already onto the next thing.'
+         Constantly overwhelmed by new things and FOMO when colleagues
+         are already onto the next thing.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'So dang hard to keep up anxiety kicks in when something new and
-         shiny and more powerful enters the chat.'
+         So dang hard to keep up anxiety kicks in when something new and
+         shiny and more powerful enters the chat.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel like I have the opportunity of a lifetime in front of
-         me, but I'm failing to see it. Daily.'
+         I feel like I have the opportunity of a lifetime in front of
+         me, but I'm failing to see it. Daily.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'The hardest thing is just the rate of change. It feels like
+         The hardest thing is just the rate of change. It feels like
          every time I get a grip on new patterns that are sane,
          everything changes again. If we could have a quiet year with
          only what we have now (even if only the models didn't change) it
          seems like we/I could develop some wisdom around how to use the
-         tools in healthy, productive, human ways.'
+         tools in healthy, productive, human ways.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'My sleep changes are due to constant tracking of whats going on
+         My sleep changes are due to constant tracking of whats going on
          within the AI development community: what new tools and new
          techniques to try in order to stay ahead. In many ways its made
          my consumption of social media: x.com and YouTube worse than it
          was. First thing I check in the morning. Last thing I check at
-         night whilst I kick my agent off.'
+         night whilst I kick my agent off.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Trying to keep up with every new tool or way of working has
-         been the biggest psychological challenge with all of this.'
+         Trying to keep up with every new tool or way of working has
+         been the biggest psychological challenge with all of this.
       </p>
    </blockquote>
       <blockquote>
       <p>
-         'Consuming AI content on Twitter or YouTube makes you feel like
+         Consuming AI content on Twitter or YouTube makes you feel like
          you're behind and need to do more. Consciously or
          subconsciously, it pushes you to always work harder without
-         breaks, which I guess results in burnout.'
+         breaks, which I guess results in burnout.
       </p>
    </blockquote>
 </details>
@@ -283,48 +283,48 @@ Respondents who did not feel pressure to use AI at work tended to describe it mo
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Don't have access to any agentic tools at work yet so there is
+         Don't have access to any agentic tools at work yet so there is
          no pressure (yet). I feel that if my livelihood was tied to
          using AI to churn out features then my anxiety would be higher.
-         I'm just having fun atm.'
+         I'm just having fun atm.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I've particularly noticed how disenfranchised I feel at work
+         I've particularly noticed how disenfranchised I feel at work
          now compared to hobby side-project. Bring able to explore and
          learn interesting combinations of tech is a lot of fun on my
          own, but having managers and designers adding slop to by day-to-
          day code makes me care very little about my own contribution to
-         products.'
+         products.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I'm luckily in the position that I'm programming AI-powered
+         I'm luckily in the position that I'm programming AI-powered
          just for fun and not have any pressure to produce valuable
-         software for the masses except for myself.'
+         software for the masses except for myself.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'It's less about the AI directly for me, and more about the
+         It's less about the AI directly for me, and more about the
          impact it has on the expectations of my employer. I currently
          feel that I could use AI just as much, in a purely personal
          capacity, and be happier and better adjusted than I am when
-         using it as much as I am as an employee of a company.'
+         using it as much as I am as an employee of a company.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel like I have no choice in this matter, that there is no
-         path to going back to the way things were.'
+         I feel like I have no choice in this matter, that there is no
+         path to going back to the way things were.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I mostly enjoy the new workflows we now have, but that might be
-         because I'm self-employed.'
+         I mostly enjoy the new workflows we now have, but that might be
+         because I'm self-employed.
       </p>
    </blockquote>
 </details>
@@ -341,57 +341,57 @@ Productivity, and whether or not AI had made them more productive, was one of th
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'It's tempting to do more but the realisation that I'm already 2-
-         3 times as productive tempers that temptation.'
+         It's tempting to do more but the realisation that I'm already 2-
+         3 times as productive tempers that temptation.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel like my coding can keep up with my brain. I'm no longer
+         I feel like my coding can keep up with my brain. I'm no longer
          limited by my input/development speed. I'm learning how to do
          things that took weeks or months to figure out previously via
          web searches and forums. But I do feel pressure to continue to
-         build more.'
+         build more.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'It continues to be a mixed bag. I have truly increased my
+         It continues to be a mixed bag. I have truly increased my
          productivity for both work and OSS, especially in cranking out
          larger meatier features or generating architectural explainers
          for a given part of a system. Just in the last couple weeks I've
          been able to push forward on large-scale ideas I'd been kicking
          around for months or years, and honestly would never have gotten
-         to by hand.'
+         to by hand.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel both exhausted and happier. I have learned so much. I'm
+         I feel both exhausted and happier. I have learned so much. I'm
          not a dev, but in a matter of weeks I've learn about Git,
          GitHub, node, react, squad , design engineering and so much
          more. I'm not becoming an expert of course but feel so empowered
          that it's worth the few hours of sleep I lost. This give me so
          much tools to realize visions of product, tools, news uses or
-         even the way I see the future!'
+         even the way I see the future!
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'AI has made me more productive and more ambitious, but it's
+         AI has made me more productive and more ambitious, but it's
          also made me more aware of the importance of good guardrails.
          I'm intentionally earning trust in my workflows instead of
-         handing everything over at once.'
+         handing everything over at once.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I've seen impact on my sleep and had a burnout during initial
+         I've seen impact on my sleep and had a burnout during initial
          exploration in Nov-Feb. But things are under control, I'm not
          getting a kick off slot machine anymore, it's just a tool now.
          I'm very productive with it, not 10x on everything's closer to
          30-50% more, but I still read the code, still review things,
-         still code interfaces and sensitive parts by hand...'
+         still code interfaces and sensitive parts by hand...
       </p>
    </blockquote>
 </details>
@@ -404,58 +404,58 @@ However, many saw their AI-enabled productivity gains as a double-edged sword, a
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I get more done, even produce less bugs, but my job turned from
-         problem solving to relaying instructions.'
+         I get more done, even produce less bugs, but my job turned from
+         problem solving to relaying instructions.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'AI made my business more profitable but I don't enjoy the work.
+         AI made my business more profitable but I don't enjoy the work.
          less deep, more scattered, more reactive to bugs and issues
          instead of shipping quality to start with. competition and speed
-         pressure is real in my vertical.'
+         pressure is real in my vertical.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'It's a love hate relationship. I can actively feel myself
+         It's a love hate relationship. I can actively feel myself
          getting worse at the actual coding and code review. But on the
          flip side, I'm enjoying seeing results faster, getting better at
          problem solving (in a different way), and shipping features and
-         updates at 10x speeds. It's a vicious cycle.'
+         updates at 10x speeds. It's a vicious cycle.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'The goal is getting to a destination. Before AI we would just
+         The goal is getting to a destination. Before AI we would just
          walk there. AI comes along, and its the shittiest car, with
          trash inside, stains, and spills. It leaks oil, spews fumes and
          is bad for the environment. No matter how terrible it is for us,
-         and the environment, it is still faster than walking.'
+         and the environment, it is still faster than walking.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Flow state has vanished. Productivity has skyrocketed. Burnout
-         probability, skyrocketed.'
+         Flow state has vanished. Productivity has skyrocketed. Burnout
+         probability, skyrocketed.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel(!) like I'm more productive but have never felt so
-         tired.'
+         I feel(!) like I'm more productive but have never felt so
+         tired.
          </p>
    </blockquote>
    <blockquote>
       <p>
-         'I miss the precision and clarity of coding by hand. But I do
+         I miss the precision and clarity of coding by hand. But I do
          not miss the relatively abysmal productivity. I hope we find a
-         way to have the best of both worlds.'
+         way to have the best of both worlds.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Using coding agents is both exhilarating and exhausting; I'm a
+         Using coding agents is both exhilarating and exhausting; I'm a
          very hands-on technical manager whose team was decimated by
          layoffs at the beginning of the year. Using AI has helped me to
          do more with less, which is great, but it still comes at the
@@ -467,7 +467,7 @@ However, many saw their AI-enabled productivity gains as a double-edged sword, a
          on personal projects to stop myself from falling into these same
          patterns outside of work. While I continue to be excited about
          the new superpowers we possess, AI feels more and more all
-         consuming.'
+         consuming.
       </p>
    </blockquote>
 </details>
@@ -480,63 +480,63 @@ Others felt apparent productivity gains with AI were somewhat illusory, offset b
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Am I creating more? Or am I just thrashing more? Can I provide
+         Am I creating more? Or am I just thrashing more? Can I provide
          evidence? Are PRs progress or just technical debt to be excised
-         later?'
+         later?
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'AI feels genuinely useful, but how useful depends heavily on
+         AI feels genuinely useful, but how useful depends heavily on
          the task at hand. When working on a web dev side project, a
          domain I know really well, I can fly through things and get a
          lot done, catching mistakes or bad decisions easily along the
          way. At work where I'm having to step into backend spring boot
          development due to lack of manpower it's also useful, but
          because I know the domain much less I find that I don't always
-         catch it making bad decisions.'
+         catch it making bad decisions.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'The quality of my output diminished significantly since I was
-         forced to use "AI" for everything. Getting to 80 or 90% became
+         The quality of my output diminished significantly since I was
+         forced to use “AI” for everything. Getting to 80 or 90% became
          super easy, but getting to 99% became almost impossible (for me,
          at least). I end every workday completely drained with 0 energy
          left for friends & family. For completeness, I've been using
          coding agents for more than 2 years now, and I have a tad under
          20 years of development experience in total. Also, I believe
          this will be an awesome tool, once hype dies down and
-         expectations adjust. Until then, this feels like a death march.'
+         expectations adjust. Until then, this feels like a death march.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Been finding it's not saving time across the team, there's been
+         Been finding it's not saving time across the team, there's been
          a lot more back and forth because other devs have gotten lazier
          and just rely on what their agent says resulting in QA sending
          tasks back as needs work. Overall it's broken even budget-time
-         wise and in some cases taken longer, even much longer in a few.'
+         wise and in some cases taken longer, even much longer in a few.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'the measurable outcomes of the effort and time and thought I'm
+         the measurable outcomes of the effort and time and thought I'm
          putting in show mixed success. In some cases I build something
          that is really helpful, but in other cases I explore and learn
          deeply while producing very little that I would actually put
          into production. It is like overthinking on steroids, because
-         the barrier to doing that is so low now.'
+         the barrier to doing that is so low now.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'With coding agents available, there is push to do more and
+         With coding agents available, there is push to do more and
          faster. AI gets things done faster but people are ignoring the
          later stages of proper review for correctness etc. AI tends to
          write lot of slop which makes reading it hard. Have seen a lot
          of times that only a subset of the code written by AI would have
-         been sufficient. De-slopping is a real challenge.'
+         been sufficient. De-slopping is a real challenge.
       </p>
    </blockquote>
 </details>
@@ -555,50 +555,50 @@ As well as feeling the pressure to use AI, developers also reported being under 
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         '...I feel I should be producing more because the perception of
+         ...I feel I should be producing more because the perception of
          those around me is that AI makes it possible, even though it
          does not (or not to the perceived degree). I feel a lot of
          anxiety about it, and I think most of my coworkers feel the same
-         anxiety but don't feel free to speak about it.'
+         anxiety but don't feel free to speak about it.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'There's an immense pressure to ship at my company. Previously
+         There's an immense pressure to ship at my company. Previously
          it was OK. You could go an entire week with one or two major
          tasks completed. Now they expect a major ship EVERY DAY. And are
-         actively punishing people whose productivity didn't rise.'
+         actively punishing people whose productivity didn't rise.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'There's way more anxiety about not being fast/productive
+         There's way more anxiety about not being fast/productive
          enough. Writing code by hand feels like taking a break (as in
-         "stealing company time"), and actual breaks feel borderline
+         “stealing company time”), and actual breaks feel borderline
          illegal.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I think the pressure from non tech team members has become
+         I think the pressure from non tech team members has become
          outrageous. They read the loudest posts on Twitter and think
          everyone with a pulse can now deliver scalable solutions at
-         light speed.'
+         light speed.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Companies are crushing devs making us to produce more and read
-         less.'
+         Companies are crushing devs making us to produce more and read
+         less.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'My management knows I use AI and seems to expect more from me
+         My management knows I use AI and seems to expect more from me
          because of it. I've even had other employees' problems passed to
-         me by them with comments like, "Just ask your AI, we have a
-         deadline to meet." I personally pay for the AI tools I use, so
-         that adds more stress there too.'
+         me by them with comments like, “Just ask your AI, we have a
+         deadline to meet.” I personally pay for the AI tools I use, so
+         that adds more stress there too.
       </p>
    </blockquote>
 </details>
@@ -611,40 +611,40 @@ Some described how their teams were downsized with the introduction of AI, leavi
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'The perfect storm of layoffs/reduced headcount, increased
+         The perfect storm of layoffs/reduced headcount, increased
          delivery pressure due to AI, has me considering leaving
          corporate software engineering as it does not feel sustainable
-         anymore.'
+         anymore.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Corporate Execs/Management only want EBIDTA and less headcounts
+         Corporate Execs/Management only want EBIDTA and less headcounts
          and they don't care on how we feel. I'm really struggling with
          the impact of AI on my mental health; the expectations placed on
          us are 10 times higher, and after 8 years, I'm considering a
-         career change.'
+         career change.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'In India, the expectation often seems to be that you should
+         In India, the expectation often seems to be that you should
          work more and more, and if a deadline is missed, managers
-         usually ask things like, "You have AI now, so why wasn't this
-         done in hours instead of days" This is something I've observed
+         usually ask things like, “You have AI now, so why wasn't this
+         done in hours instead of days” This is something I've observed
          across many Indian service-based companies. My old team used to
          have 4-5 developers before AI, but now it's often just 2 people,
          while the expectation is still to deliver the same output as 5
          developers or even more because AI exists. ... In some cases,
          I've even seen colleagues take leave just to work on tasks
          quietly, without being interrupted by managers or facing
-         embarrassment in standups...'
+         embarrassment in standups...
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I have more responsibilities than expected to my level, because
-         of what AI enables, yet that is not reflected on salary so far.'
+         I have more responsibilities than expected to my level, because
+         of what AI enables, yet that is not reflected on salary so far.
       </p>
    </blockquote>
 </details>
@@ -657,27 +657,27 @@ Many cited the speed and volume at which their managers now expect them to ship 
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'A lot of the burnout I'm feeling isn't necessarily due to AI
+         A lot of the burnout I'm feeling isn't necessarily due to AI
          making it possible to do more. It's more that my organization
          expects it to do more. And the more isn't about building a
          feature better. It's about building more features faster. And if
          we were building a single feature better, my contact switching
          might not be so bad as trying to deliver four to five features
-         in parallel.'
+         in parallel.
       </p>
    </blockquote>
          <blockquote>
       <p>
-         'The expectation of enhanced productivity gave me burnout, and
+         The expectation of enhanced productivity gave me burnout, and
          other health issues. I'm really considering a sabbatical to take
          care of my health, but I'm worried things will be worse when I
          come back, especially considering layoffs and the overall state
-         of the world economy.'
+         of the world economy.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I have 19 years of experience as a professional software engineer.
+         I have 19 years of experience as a professional software engineer.
          My optimism for this career has never been lower. I have struggled
          with over work and burnout throughout my career. I try very hard to
          establish boundaries to keep my work healthy. The pressure I feel now
@@ -689,7 +689,7 @@ Many cited the speed and volume at which their managers now expect them to ship 
          are not AI native we are not a fit for the company. I'm constantly
          exhausted at work. I have to produce more and more. I context switch more
          than ever. I have between 2 and 5 agents going all working different
-         problems...'
+         problems...
       </p>
    </blockquote>
 </details>
@@ -702,14 +702,14 @@ Increased expectations of productivity often led respondents to compare their ow
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'The constant thought of feeling behind and when it doesn't work
+         The constant thought of feeling behind and when it doesn't work
          or produces slip code, blaming yourself that you mustn't be
-         doing it correctly.'
+         doing it correctly.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I (fortunately) am employed full time as a SWE. There is immense
+         I (fortunately) am employed full time as a SWE. There is immense
          pressure from upper management to increase output; KPIs are quite
          literally double output expectations from previous years. In terms
          of the metrics that the company tracks (merged PRs, cycle time,
@@ -726,19 +726,19 @@ Increased expectations of productivity often led respondents to compare their ow
          or less, everything. Everyone should be able to work on any kind of task,
          and individual's stand out by the sheer amount of work they produce
          rather than the quality, depth, and ability that it used to be just a
-         year ago.'
+         year ago.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I'm ok mentally, but I do work a lot more. One thing I notice
+         I'm ok mentally, but I do work a lot more. One thing I notice
          is anyone can produce web apps now, no one has said this to me
          but I feel I need to always be delivering better quality and at
          a much higher pace to prove my worth as the pro web dev. E.g you
          say 1 week for a new integrated feature, but a non dev one shots
          something that looks visually appealing it in a day, it devalues
          your work even if behind the scenes it can't integrate well and
-         is throw away code.'
+         is throw away code.
       </p>
    </blockquote>
 </details>
@@ -753,7 +753,7 @@ Developers explained how it can be difficult to maintain expected quality standa
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I feel a significant amount of pressure to produce more,
+         I feel a significant amount of pressure to produce more,
          knowing less about the overall architecture of our system, and
          it genuinely feels like we will create a problem somewhere in
          the system at some point that none of us will be able to solve
@@ -764,7 +764,7 @@ Developers explained how it can be difficult to maintain expected quality standa
    </blockquote>
    <blockquote>
       <p>
-         'AI coding is changing the business of software delivery to a
+         AI coding is changing the business of software delivery to a
          ridiculous degree. ... Expectations are now completely
          unrealistic as we formed a new team to turn fantasy into a fully
          secure and shippable app with 6 weeks. Huge amounts of stress,
@@ -772,14 +772,14 @@ Developers explained how it can be difficult to maintain expected quality standa
          least a third of the team set up to deliver have nothing to do
          cause it's already in whatever the AI produced. Little thought
          to debugging, monitoring or support but still constant pressure.
-         It's a shitshow.'
+         It's a shitshow.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel the pressure to be more efficient than to be a better
+         I feel the pressure to be more efficient than to be a better
          engineer by quality. I am not on a senior level to be confident
-         on my judgement and the pressure just amplifies my self-doubt.'
+         on my judgement and the pressure just amplifies my self-doubt.
       </p>
    </blockquote>
 </details>
@@ -796,7 +796,7 @@ AI-fuelled productivity culture seemed to be giving rise to a workplace dynamic 
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Additionally, what made me feel burn out at a point was that
+         Additionally, what made me feel burn out at a point was that
          the company I worked for push out AI to everyone to help develop
          things faster without ever trying to give incentives; at the
          end, reviews pile up to engineers (who will be held accountable
@@ -804,12 +804,12 @@ AI-fuelled productivity culture seemed to be giving rise to a workplace dynamic 
          fearmongering-based marketing and quantity-based marketing
          (number of commits/PRs/deployments) instead of a humanized and
          quality-based marketing; it made the executives they have the
-         silver bullet to make their business successful.'
+         silver bullet to make their business successful.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I don't enjoy software anymore. I genuinely don't. My team
+         I don't enjoy software anymore. I genuinely don't. My team
          mates just YOLO the entire thing. I can't review the codebase
          anymore, it's just too much daily changes. The product is
          completely broken because Agents don't even take note of unhappy
@@ -820,12 +820,12 @@ AI-fuelled productivity culture seemed to be giving rise to a workplace dynamic 
          to start my life over again. AI will be in new career but other
          careers have a lot more adults in the room. I haven't built a
          side project in months because the sheer volume of agentic code
-         just drives me insane.'
+         just drives me insane.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'At my company there is an explicit statement that I'm
+         At my company there is an explicit statement that I'm
          accountable for everything that gets merged under my name. That
          means no lines of code get committed without me reviewing and
          understanding every single one. This takes longer than if I were
@@ -836,7 +836,7 @@ AI-fuelled productivity culture seemed to be giving rise to a workplace dynamic 
          threat of unemployment. I have been a software engineer for 18+
          years and I will not succumb to the idiocy, but I also feel
          scared for my professional future. I'll let you judge for
-         yourself, how healthy any of this really is!'
+         yourself, how healthy any of this really is!
       </p>
    </blockquote>
    <blockquote>
@@ -848,9 +848,9 @@ AI-fuelled productivity culture seemed to be giving rise to a workplace dynamic 
          causing competition with coworkers to push harder, review our
          work less, put more of a PR review burden on each other. This
          culture shift has absolutely destroyed the enjoyment or pride I
-         used to feel in my work, whilst having to "perform" enjoyment
+         used to feel in my work, whilst having to “perform” enjoyment
          and enthusiasm to make sure my performance review goes well. I'm
-         tired, boss.'
+         tired, boss.
       </p>
    </blockquote>
 </details>
@@ -869,23 +869,23 @@ Another big topic was how AI is changing the nature of development work. Respond
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         '...the code review process, which is my least favorite aspect of
-         engineering, is basically all I do.'
+         ...the code review process, which is my least favorite aspect of
+         engineering, is basically all I do.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'AI should be a supporting tool. Because otherwise, you reduce yourself
-         to a overpaid code reviewer.'
+         AI should be a supporting tool. Because otherwise, you reduce yourself
+         to a overpaid code reviewer.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I see myself having a harder time reviewing others code too, there is
+         I see myself having a harder time reviewing others code too, there is
          a sense of too much review having to happen and it makes things feel
          way harder than previous just due to sheer volume. I would like to
          understand how others turn/frame the tools as quality tools rather than
-         productivity tools.'
+         productivity tools.
       </p>
    </blockquote>
 </details>
@@ -900,11 +900,11 @@ This change was often associated with a feeling that work is more fatiguing than
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I feel like the pressure is always on, because even if I choose to
+         I feel like the pressure is always on, because even if I choose to
          slow down my coworkers seem to be always pushing PRs or reviewing
          other's PRs. PRs these days are 2000 lines and comments and
          descriptions are so verbose and there's an expectation to review
-         them even with very less context as everyone is moving so fast...'
+         them even with very less context as everyone is moving so fast...
       </p>
    </blockquote>
 </details>
@@ -917,18 +917,18 @@ Diagnosing and fixing these problems might entail retroactively figuring out wha
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'You find yourself asking the agents all day about the software,
+         You find yourself asking the agents all day about the software,
          it's fucking exhausting, especially as they'll often get it wrong/read
-         stale comments they wrote/an old plan doc.'
+         stale comments they wrote/an old plan doc.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I'm essentially doing double the mental work (often more than double,
+         I'm essentially doing double the mental work (often more than double,
          because something in the AI generated code - while it might work - doesn't
          necessarily make sense to me, so I have to figure out its entire thinking
          process first). Not to even mention the number of times AI has straight-up
-         lied to me and suggested functions that do not even exist.'
+         lied to me and suggested functions that do not even exist.
       </p>
    </blockquote>
 </details>
@@ -941,8 +941,8 @@ On top of this, because AI makes it possible to open issues and PRs faster than 
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I haven't built a side project in months because the sheer volume
-         of agentic code just drives me insane.'
+         I haven't built a side project in months because the sheer volume
+         of agentic code just drives me insane.
       </p>
    </blockquote>
 </details>
@@ -955,18 +955,18 @@ Accompanying this shift from writing to reviewing code, developers talked about 
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I'm more of a software architect and was slowed down by my ability to
+         I'm more of a software architect and was slowed down by my ability to
          write code that matched my kernel ideas. I'm loving the freedom of not
          worrying about the curly branches and being able to focus on the beauty
          in my kernel design - realizing the concepts, implementing the abstractions,
-         to make a clean engine.'
+         to make a clean engine.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Enjoyment and flow are different things. I am in flow more often, I enjoy
+         Enjoyment and flow are different things. I am in flow more often, I enjoy
          product building, but lost the enjoyment of putting the code together
-         myself.'
+         myself.
       </p>
    </blockquote>
 </details>
@@ -980,7 +980,7 @@ However, developers who enjoy creating, problem-solving and close proximity to t
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I swear I keep hearing from managers that the industry is changing
+         I swear I keep hearing from managers that the industry is changing
          and the meaning of your role or level has evolved. And it's like
          please I didn't sign up for any of this. Let me just do my work. And
          I kind of get it, you know, higher abstractions and whatnot, but the
@@ -993,12 +993,12 @@ However, developers who enjoy creating, problem-solving and close proximity to t
          a thread but they see AI like a magic pill or a bean that you put in
          your repo and a giant beanstalk would come out. Oh, why is this work
          hard? Can't AI do it? Who do you think needs to teach AI how to do
-         it and then verify if it did it right?!'
+         it and then verify if it did it right?!
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I love being a developer - I absolutely love thinking through a
+         I love being a developer - I absolutely love thinking through a
          problem, coming up with a solution, deciding what the best options
          are, work through the whole problem, working out the most efficient
          solution that I can come up with. This is 100% the aspect of coding
@@ -1009,14 +1009,14 @@ However, developers who enjoy creating, problem-solving and close proximity to t
          double the mental work (often more than double, because something in
          the AI generated code - while it might work - doesn't necessarily
          make sense to me, so I have to figure out its entire thinking
-         process first)...'
+         process first)...
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I just don't feel smart anymore, and feel like I'm lagging because
+         I just don't feel smart anymore, and feel like I'm lagging because
          I enjoy the problem solving aspect so much that I'm not really touching
-         AI that often. When I do use AI I generally just feel gross.'
+         AI that often. When I do use AI I generally just feel gross.
       </p>
    </blockquote>
 </details>
@@ -1029,19 +1029,19 @@ Developers often talked about how these shifts towards reviewing and architectin
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'The time between impactful technical decisions that require deep
+         The time between impactful technical decisions that require deep
          thinking and understanding shrunk very sharply, because
          implementation (code generation) takes a couple of minutes at most.
          This used to be a large chunk of the focus/flow time, and it barely
-         exists anymore, largely replaced by code review.'
+         exists anymore, largely replaced by code review.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'My biggest issue is the mental drain of getting my agents unstuck.
+         My biggest issue is the mental drain of getting my agents unstuck.
          20 issues a day that are all tedious, hard decisions, need to talk
          to another human, design heavy or otherwise mentally taxing of some
-         form.'
+         form.
       </p>
    </blockquote>
 </details>
@@ -1062,20 +1062,20 @@ Another change in the nature of development work was that respondents described 
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I still consider AI assisted development to be a net positive,
+         I still consider AI assisted development to be a net positive,
          despite the frustration that I constantly have to fight and berate
-         these stupid machines to get them to do what I want.'
+         these stupid machines to get them to do what I want.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Everyone says vibe coding is super fun, I haven't found it to be
-         that way. I just get frustrated and give up.'
+         Everyone says vibe coding is super fun, I haven't found it to be
+         that way. I just get frustrated and give up.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I cuss at the AI a lot when it does stoopid mistakes.'
+         I cuss at the AI a lot when it does stoopid mistakes.
       </p>
    </blockquote>
 </details>
@@ -1088,71 +1088,71 @@ Existing research has shown frustration to be a common emotion when using agents
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Swearing at the agents a lot ... using exclusively codex. Can't tolerate
-         sycophantic Claude agent.'
+         Swearing at the agents a lot ... using exclusively codex. Can't tolerate
+         sycophantic Claude agent.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'The lying and casino element has knocked me back big time. Built a
+         The lying and casino element has knocked me back big time. Built a
          whole homelab just to make sure it isn't doing that. The carrot cloud
-         model is dead in my eyes.'
+         model is dead in my eyes.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Cognitive overload from not understanding what AI is saying is
+         Cognitive overload from not understanding what AI is saying is
          what's starting to affect me. models will list '1. an entry was missing
          from the manifest -  fixed' (no context, they never give context..)
          instead of saying '1. the component was not defined as a dependency in
          registry.ts - fixed', just to name a single example. But yeah, this shit
          is starting to hurt. I'e found myself in tears several times b/c I want
          to ship something but this has killed my ability to spot slop and de-slop
-         b/c I have no fucking idea what these models are saying!'
+         b/c I have no fucking idea what these models are saying!
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'You find yourself asking the agents all day about the software,
+         You find yourself asking the agents all day about the software,
          it's fucking exhausting, especially as they'll often get it wrong/read
-         stale comments they wrote/an old plan doc.'
+         stale comments they wrote/an old plan doc.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I often plan tasks in detail together with AI, and everything seems
+         I often plan tasks in detail together with AI, and everything seems
          ready for implementation, but the execution repeatedly gets stuck or
          makes the same mistakes again, even with well-defined rules and skills
          in place. After model updates, it often feels like starting from scratch
-         again. This is especially frustrating with larger, more ambitious projects.'
+         again. This is especially frustrating with larger, more ambitious projects.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Lack of trust on anyone or anything now, Caused by these things that
+         Lack of trust on anyone or anything now, Caused by these things that
          are manipulative word salad liar machines. But I still think this is not
          an AI problem, somebody should make it better, Its the AI peddlers marketing
-         bullshit thats causing this issue for all developers.'
+         bullshit thats causing this issue for all developers.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I find that Opus 5 communication is so bad it has increased my cognitive
-         load so much just trying to understand it that I am starting to hate it.'
+         I find that Opus 5 communication is so bad it has increased my cognitive
+         load so much just trying to understand it that I am starting to hate it.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I'm essentially doing double the mental work (often more than double,
+         I'm essentially doing double the mental work (often more than double,
          because something in the AI generated code - while it might work - doesn't
          necessarily make sense to me, so I have to figure out its entire thinking
          process first). Not to even mention the number of times AI has straight-up
-         lied to me and suggested functions that do not even exist.'
+         lied to me and suggested functions that do not even exist.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I started using recently and I get annoyed with it's mistakes quite often.'
+         I started using recently and I get annoyed with it's mistakes quite often.
       </p>
    </blockquote>
 </details>
@@ -1165,26 +1165,26 @@ Part of the experience of AI frustration seemed to stem from the fact that commu
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I'm starting to hate my job because of this shit. It's like working
+         I'm starting to hate my job because of this shit. It's like working
          with interns that won't never apply retroactively the shit I teach them.
          I don't want to fucking update my AGENTS.md or create skills, no. I
          care about code quality, I care about polished code. I care about the
-         craft.'
+         craft.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Working a corporate job and completely lost the will to do software
+         Working a corporate job and completely lost the will to do software
          engineering anymore, everyday feels like a babysitting session for
          Claude, who outputs verbal slop at me and I have to read it, it's
          very tiring, sitting on my chair on the verge of crashing out, software
-         engineering has become a joke.'
+         engineering has become a joke.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel like a strong secondary to a junior dev that's extremely fast
-         but has no experience.'
+         I feel like a strong secondary to a junior dev that's extremely fast
+         but has no experience.
       </p>
    </blockquote>
 </details>
@@ -1197,18 +1197,18 @@ Unable to fully trust their new agentic colleagues, respondents described having
    <summary>More quotes</summary>
       <blockquote>
       <p>
-         'I think AI coding works well in two scenarios. 1) You can look at it
+         I think AI coding works well in two scenarios. 1) You can look at it
          like the worst PhD from the best university. 2) It's already been
          specifically trained on exactly what we're demanding of it. If scoped to
          these two scenarios/roles, it's pretty supportive. My personal test as
          to whether I'm letting it out of these roles is if I can out-reason its
          answers. So for me, using AI is a slow and active process, as opposed
-         to a fast, passive process a lot devs seem to suffer from.'
+         to a fast, passive process a lot devs seem to suffer from.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Coding with AI is at the same time magical and pure madness. If
+         Coding with AI is at the same time magical and pure madness. If
          you do not know how to manage these agents, test the heck out of
          every feature or function coded, and don't have a plan, it will
          absolutely wreck your production and your sanity. ... The social
@@ -1218,24 +1218,24 @@ Unable to fully trust their new agentic colleagues, respondents described having
          absolutely magical. But good Lord I bow down to those that say
          they set it on autopilot pilot, go golfing, and come back to
          everything magically just working without one royally intense and
-         focused human in the loop with a whip in hand.'
+         focused human in the loop with a whip in hand.
       </p>
    </blockquote>
 </details>
 
 Many developers found this change in the nature of work, from collaborating with trusted human colleagues to closely managing unpredictable agents, deeply unrewarding.
 
-> *'The nature of "work" has changed from something akin to an artisan task, to babysitting idiots and constantly fixing mistakes made by a machine.'*
+> *'The nature of “work” has changed from something akin to an artisan task, to babysitting idiots and constantly fixing mistakes made by a machine.'*
 
 <details>
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         '...Now with AI, everyone gets to experience the joy of being an EM
+         ...Now with AI, everyone gets to experience the joy of being an EM
          for a swarm of robots. My whole job is setting up bumper lanes and
          writing specs and tickets for a bunch of virtual interns I can't trust,
          and I also have to guard the codebase against all the slop that everyone
-         else's dogshit process churns out. It sucks ass and I hate it.'
+         else's dogshit process churns out. It sucks ass and I hate it.
       </p>
    </blockquote>
 </details>
@@ -1248,18 +1248,18 @@ Additionally, some respondents felt AI is eroding their *connection to their hum
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I am a senior software engineer (mobile dev) at one of those companies
+         I am a senior software engineer (mobile dev) at one of those companies
          that burn ridiculous amounts of money on AI quarterly, and encouraged to
          use AI as much as possible. I've never felt as alone as I do now. We're
          no longer expected to work with each other, but instead chat all day with
          a soulless bot designed to fake human behavior so we become addicted to
          it. It also doesn't help that its responses are completely devoid of
-         humanity and, even if useful, not at all like talking to a person.'
+         humanity and, even if useful, not at all like talking to a person.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'What bothers me more than how AI has changed coding is how it has killed
+         What bothers me more than how AI has changed coding is how it has killed
          so much human to human interaction at work. Nobody asks questions anymore.
          It's more likely you will get a PR with an insanely long LLM-authored
          description because Claude said that was the solution to their problem.
@@ -1274,7 +1274,7 @@ Additionally, some respondents felt AI is eroding their *connection to their hum
          and frankly exhausting to read. Personally I think this shift is damaging
          my mental health more than the push to produce an increasing amount of code.
          Hopefully it's just my company's culture and moving elsewhere will fix it,
-         although I fear this is the reality everywhere now.'
+         although I fear this is the reality everywhere now.
       </p>
    </blockquote>
 </details>
@@ -1301,61 +1301,61 @@ Feeling increasingly like downtime is unproductive and unprofitable, some respon
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Even when I'm firm about my boundaries, the fact that others are using AI
+         Even when I'm firm about my boundaries, the fact that others are using AI
          at all times gives a sense of falling behind on off hours. The idea that I
          can always chat with an AI to kick off some work makes time away from my
          computer feel less like a breather and just another time to be optimized
-         for productivity.'
+         for productivity.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Biggest thing I feel is the pressure of 'I am now enabled to do a lot more'
-         which manifested into "I'm wasting my time' in workplace and my own time
+         Biggest thing I feel is the pressure of “I am now enabled to do a lot more”
+         which manifested into "I'm wasting my time” in workplace and my own time
          because I'm not rich. pre AI, I have a good job, steady life, expectation is
-         the same. Now everything seems/deemed to be chaotic.'
+         the same. Now everything seems/deemed to be chaotic.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         ‘Idk what to tell you man. AI is demonstrably killing us and no one is
-         doing anything about it. My job used to be "write code to solve problems."
-         Now my job is "talk to the AI agent to make it write code to solve ALL THE
+         Idk what to tell you man. AI is demonstrably killing us and no one is
+         doing anything about it. My job used to be “write code to solve problems.”
+         Now my job is “talk to the AI agent to make it write code to solve ALL THE
          PROBLEMS. Then DISCOVER MORE PROBLEMS and repeat until you die and we've
-         spent every resource imaginable."’
+         spent every resource imaginable.”
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Bed time, that's another monster but when you work for yourself, time
+         Bed time, that's another monster but when you work for yourself, time
          becomes a secondary matter. No kids, happy wife, I don't care if I'm
          coding late night or broad day. This is a new habit for me and after some
          thought, yes, it's likely brought out by AI. Infinite productivity can be
-         very addicting!'
+         very addicting!
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I often find myself getting up at 2, 3, or 4AM to check on agents.
-         Sometimes multiple times a night. Always been curious how common that is.'
+         I often find myself getting up at 2, 3, or 4AM to check on agents.
+         Sometimes multiple times a night. Always been curious how common that is.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'AI makes me feel like limits, stopping, small scale changes aren't possible
+         AI makes me feel like limits, stopping, small scale changes aren't possible
          anymore because -- why? When there's this tool that allows me to ship 8 times
          much more, there is no explanation as to why I would craft slower. There are
          no limits anymore, a blessing and a curse. But the toll is real: why ship a
          half-assed MVP for a feature when, for the same effort as before, a complete
-         feature is possible now?'
+         feature is possible now?
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'There is a certain joy in the ability to finally work on things you otherwise
+         There is a certain joy in the ability to finally work on things you otherwise
          would never have had time for, whether that be side projects, quality of life
          for your job, or learning new things. But that constantly fights with the feeling
-         that you must be spending your time doing so.'
+         that you must be spending your time doing so.
       </p>
    </blockquote>
 </details>
@@ -1368,13 +1368,13 @@ This anxiousness to continually exploit the possibilities offered by AI was heig
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I feel like I'm wasting money if I don't use my limits efficiently which
-         adds more pressure to us it.'
+         I feel like I'm wasting money if I don't use my limits efficiently which
+         adds more pressure to us it.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'For me, i think the subscriptions are causing the most mental drain.
+         For me, i think the subscriptions are causing the most mental drain.
          The MASSIVE FOMO by not making the most of the 'bargain' influence -
          like what kind of an idiot wouldn't pay $200 for $5000 worth of usage...
          of wait it's dropping to $4000... i best get my projects done NOW before
@@ -1383,24 +1383,24 @@ This anxiousness to continually exploit the possibilities offered by AI was heig
          exhausting... and then you end up with a system only sol or fable can
          understand, but it was so close to completion... if i just get that bit
          of polish i can use my super new harness tools to speed up my next project...
-         honestly i'm just exhausted feeling like I need to "solve" AI for my own
+         honestly i'm just exhausted feeling like I need to “solve” AI for my own
          workflows. As programmers we love golden hammers and silver bullets, so i
-         guess that makes AI the arkenstone and we all have dragon fever now.'
+         guess that makes AI the arkenstone and we all have dragon fever now.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'All of this is because of the limited usage and the thought of running
+         All of this is because of the limited usage and the thought of running
          behind. I don't want to pay and then not completely use it. Because it's
-         damn costly.'
+         damn costly.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'The token limit our company provides is very low from where it started
+         The token limit our company provides is very low from where it started
          and now there is extra pressure in how to use it. Originally what meant
          to solve boring tasks has now become a precious thing that only needs to
-         be used for very important tasks.'
+         be used for very important tasks.
       </p>
    </blockquote>
 </details>
@@ -1415,14 +1415,14 @@ Technological advancement and automation has long carried with it the promise of
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         '...My relationship with AI is highly ambiguous. One one hand, it's
+         ...My relationship with AI is highly ambiguous. One one hand, it's
          addictive, with all the side-effects, coming from it. On the other hand:
-         it allows me currently to "work two jobs", without spending all too much
+         it allows me currently to “work two jobs”, without spending all too much
          time at my computer. I'm a employed developer AND a freelancer, and the
          income boost through juggling my freelance gigs with relative easy is
          considerate. So I can practically right now earn a LOT more money, than
          I did before, which is nice, but at the same time I literally close to
-         burning out from time to time.'
+         burning out from time to time.
       </p>
    </blockquote>
 </details>
@@ -1435,32 +1435,32 @@ On the other hand, many described feeling too *fatigued* after a day spent wrang
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'The type of tired that I feel at the end of the day is different. I don't
+         The type of tired that I feel at the end of the day is different. I don't
          have a word or phrase for it, but I feel different after a day full of
          agentic coding vs. a day of coding on my own, or writing docs, or even being
          stuck in meetings... Part of it is feeling less able to make decisions,
          although that's not quite it. I also notice less motivation to read or
          watch educational or productive content and much more of a pull to pure
-         entertainment in the evenings.'
+         entertainment in the evenings.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I haven't built a side project in months because the sheer volume
-         of agentic code just drives me insane.'
+         I haven't built a side project in months because the sheer volume
+         of agentic code just drives me insane.
       </p>
    </blockquote>
 </details>
 
 Additionally, several respondents (particularly junior developers) reported finding it hard to learn on the job when they are expected to use AI heavily and ship quickly. This left them having to *use their free time to learn* and stay competitive in an increasingly precarious job market. _(For more effects of AI coding on learning, see [section 5](#5-working-with-less-friction).)_
 
-> *'The big one for me was the whole "if you don't learn it you'll be left behind" narrative. Instead of up-skilling at my own pace (which fit around the shifting context of home/family life), I suddenly found myself having to learn on top of work and family. Because if I didn't learn I wouldn't have the work. It's fuckin' bonkers.'*
+> *'The big one for me was the whole “if you don't learn it you'll be left behind” narrative. Instead of up-skilling at my own pace (which fit around the shifting context of home/family life), I suddenly found myself having to learn on top of work and family. Because if I didn't learn I wouldn't have the work. It's fuckin' bonkers.'*
 
 <details>
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I'm a junior-mid level developer, and using AI for speed is really
+         I'm a junior-mid level developer, and using AI for speed is really
          hindering my learning. I hate relying on AI so much, but I'm basically
          forced to use it or else I won't produce as much (or as quickly) at my day
          job. The company has done a couple layoff rounds this year, so I can't
@@ -1469,7 +1469,7 @@ Additionally, several respondents (particularly junior developers) reported find
          learning on the job is hard with how fast we move. My seniors are all too
          busy writing tech reviews and tackling their own tickets with multiple
          agents, and picking up the slack from recent layoffs to mentor me properly.
-         It sucks being a junior right now, at least in a startup-type environment.'
+         It sucks being a junior right now, at least in a startup-type environment.
       </p>
    </blockquote>
 </details>
@@ -1488,16 +1488,16 @@ Respondents with greater freedom over how, where and when they work seemed bette
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I've found that AI allows me to complete my work more quickly and frees me
+         I've found that AI allows me to complete my work more quickly and frees me
          up to do other things. I work from home and for a small company that assigns
          me projects and tasks, not one that expects me to be at my desk 8 hours a day
          producing. So when I finish my assigned project/task I am free to do whatever
-         I want.'
+         I want.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...using AI gives flexibility to do other things while the AI is working
+         ...using AI gives flexibility to do other things while the AI is working
          but the problem comes when what we do is more work related tasks ... so at
          the end my working day becomes fully working time and then extra work at night
          or weekends because this AI addiction starts creating burnout. If the normal
@@ -1506,8 +1506,8 @@ Respondents with greater freedom over how, where and when they work seemed bette
          extended but very flexible working time that will allow me to, for example,
          attend to my kids activities that sometimes overlap working hours, or have
          some walks, gym, nap, watch TV, etc. during working hours in exchange for
-         working in other non-working hours when maybe I've "nothing" really to do or
-         when is not the best time for that.'
+         working in other non-working hours when maybe I've “nothing” really to do or
+         when is not the best time for that.
       </p>
    </blockquote>
 </details>
@@ -1528,14 +1528,14 @@ The changes to the nature of development work and the expectations associated wi
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'AI is taking away my essence and my joy of crafting'
+         AI is taking away my essence and my joy of crafting
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'In general I'm feeling less creative with AI and constantly questioning if
+         In general I'm feeling less creative with AI and constantly questioning if
          I am doing the right thing. I'm trying to figure out a way forward without
-         losing my joy or creativity in a job and craft I used to love'
+         losing my joy or creativity in a job and craft I used to love
       </p>
    </blockquote>
 </details>
@@ -1548,22 +1548,22 @@ Some found this change profoundly sad, describing it in terms of *loss, grief an
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Sometimes I get sparks of excitement from how much is possible with AI tooling,
+         Sometimes I get sparks of excitement from how much is possible with AI tooling,
          but broadly its just massive bouts of depression & grief of loss of what made me
-         love development in the first place.'
+         love development in the first place.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...I'll grieve the loss of something beautiful for a while, but I'm also hopeful
-         about my future away from tech.'
+         ...I'll grieve the loss of something beautiful for a while, but I'm also hopeful
+         about my future away from tech.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'It feels like a different job entirely now. It will take time to come to terms
+         It feels like a different job entirely now. It will take time to come to terms
          with that. In the meantime, it feels like we have to go through the grieving process
-         to let go of what software engineering was before.'
+         to let go of what software engineering was before.
       </p>
    </blockquote>
 </details>
@@ -1580,33 +1580,33 @@ This matches a phenomenon in the field of occupational psychology known as **ide
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I feel less motivated to work. That my skillset is less valuable and the creative
-         process is no longer there.'
+         I feel less motivated to work. That my skillset is less valuable and the creative
+         process is no longer there.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'It just feels soul crushing, I feel like my skills and expertise used to
+         It just feels soul crushing, I feel like my skills and expertise used to
          be respected and almost revered. Now I feel like dog who is constantly being
-         kicked.'
+         kicked.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'On the one hand I love the productivity. As an engineer I can steer AI the way I
+         On the one hand I love the productivity. As an engineer I can steer AI the way I
          want and produce stuff way faster. Take on big parts of features and build it. I
          can learn, I can ask it to challenge my (technical approaches which is great). On
          the other hand I feel the diminishing value of knowing or studying the nitty gritty
-         details, getting depressed with thoughts like "will this all still matter in 5-10
-         years?".'
+         details, getting depressed with thoughts like “will this all still matter in 5-10
+         years?”.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I don't prompt past midnight, and I do exercise quite a bit to help with mental
+         I don't prompt past midnight, and I do exercise quite a bit to help with mental
          health. But I still find myself burning out feeling less and less valued. I do
          get stuff done, I just feel like it's at the cost of my reputation or my skills
-         as an engineer.'
+         as an engineer.
       </p>
    </blockquote>
 </details>
@@ -1619,14 +1619,14 @@ They felt aspects of *what it means to be a developer* — someone who write
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I've had severe panic attacks, gut/stomach pain, severe anxiety. Part of that
+         I've had severe panic attacks, gut/stomach pain, severe anxiety. Part of that
          was the job market, but the majority has been watching AI completely upend the
-         role of a programmer.'
+         role of a programmer.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I loved the learning part of coding, and now there's this constant struggle of:
+         I loved the learning part of coding, and now there's this constant struggle of:
          do I give this task to an agent, or do I open the editor and try to figure it out
          myself? Obviously, the latter is way more fun to me, but then I start wondering:
          is the time spent doing it myself worth it? And should that even matter? I'm almost
@@ -1634,7 +1634,7 @@ They felt aspects of *what it means to be a developer* — someone who write
          I'm not trying to sound like a doomer. I love AI, and what we're able to accomplish
          with it is incredible. I think I'm just trying to figure out what my role is in
          all of this, what it means to keep getting better, and where the joy of actually
-         doing the work fits in.'
+         doing the work fits in.
       </p>
    </blockquote>
 </details>
@@ -1647,14 +1647,14 @@ Finally, many feared *losing their developer jobs altogether* as companies incre
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I've been a dev for almost a decade and it has been my passion and hobby and
+         I've been a dev for almost a decade and it has been my passion and hobby and
          now I honestly feel like I might not be able to do this the next 30 odd years
-         till I look at retiring. I'm 32.'
+         till I look at retiring. I'm 32.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Seems like our profession will not exist in a few years...'
+         Seems like our profession will not exist in a few years...
       </p>
    </blockquote>
 </details>
@@ -1669,85 +1669,85 @@ Unresolved identity threat has consequences for mental well-being. It can cause 
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I am constantly worried about being replaced because AI is improving at doing
+         I am constantly worried about being replaced because AI is improving at doing
          everything I have to offer faster than I am able to learn new things to gain an
-         edge over it'
+         edge over it
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I don't have the experience and skills necessary to continue to be "smarter"
+         I don't have the experience and skills necessary to continue to be “smarter”
          than the LLM, so I feel like I'm constantly missing things in the AI's results
          that I should be catching. I'm a senior dev, but I've never felt more dumb and
          disconnected in my life. I've been trying to read and write more in my free time,
          just to keep my brain engaged and my thoughts moving. Having deep conversations
-         with friends also helps.'
+         with friends also helps.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I've felt actually less self worth and I do think this may have triggered severe
+         I've felt actually less self worth and I do think this may have triggered severe
          imposter syndrome. Also felt anxious and pretty bad for the first time in my life,
-         like burning out or depression.'
+         like burning out or depression.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Now I feel useless. Anyone with some system design knowledge can build pretty
+         Now I feel useless. Anyone with some system design knowledge can build pretty
          much anything. I still write code by hand and when I get stuck on something, I
          ask the agent and fixes it in 30 seconds with the right context what me could
          have taken hours or days even. We were looked up by society like wow they geniuses
-         to be downgraded to "400 dollars for a feature ? chatgpt can make it in 5 minutes
-         for free". I feel my bachelors my years of experience are equivalent to nothing.'
+         to be downgraded to “400 dollars for a feature ? chatgpt can make it in 5 minutes
+         for free”. I feel my bachelors my years of experience are equivalent to nothing.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I also feel threatened by younger AI-booster devs who think AI can create
+         I also feel threatened by younger AI-booster devs who think AI can create
          automated test suites to match the app code they generate. The real threat is
          perceived productivity by management when the big gap is time and expertise to
          actually think through problems and risks. I have struggled with worry, anxiety,
          stress-related episodic illnesses like panic attacks, diminished self-confidence,
          and other behaviours, burnout, energy and stamina depletion, retrenchment in
          communication and social skills (isolation and introversion). Challenging at this
-         stage of a career.'
+         stage of a career.
       </p>
    </blockquote>
 </details>
 
 Furthermore, the more strongly one identifies with the threatened role, the more likely they are to experience these negative effects ([Petriglieri, ibid.](https://www.jstor.org/stable/41318089?seq=1)). AI identity threat left respondents who reported caring deeply about the craft of programming feeling devalued, demotivated, questioning their worth to others and wondering whether they want to continue working in software in the future. This seemed to be particularly acute among participants who identified as **autistic**, and described programming as a special interest or an important way in which they can be valuable to others without requiring strong social skills.
 
-> *‘...There are many ways to contribute to somebody's life … Like "being present", "being emotionally supportive", "being a good person to somebody". Everything of which spins around the skills I don't have. Social fucking skills. Coding is the only thing I have. I sit in my room, never leave, scared and have no idea about how to talk to people and make contributions into society. ... I have no way to connect with people as everybody else does. Coding is my special interest and I genuinely saw myself doing it all my life to achieve everything else. To be of use to society. But if it's taken away, what's left?'*
+> *‘...There are many ways to contribute to somebody's life … Like “being present”, “being emotionally supportive”, “being a good person to somebody”. Everything of which spins around the skills I don't have. Social fucking skills. Coding is the only thing I have. I sit in my room, never leave, scared and have no idea about how to talk to people and make contributions into society. ... I have no way to connect with people as everybody else does. Coding is my special interest and I genuinely saw myself doing it all my life to achieve everything else. To be of use to society. But if it's taken away, what's left?'*
 
 <details>
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'The folks who find their identity in the code itself or in the process of
+         The folks who find their identity in the code itself or in the process of
          hand writing code are struggling the most right now. Code is now cheap (to
          create at least). Now the focus is on architecture, security, and taste over
          time. The people who are able to adapt to this newest abstraction layer will
-         be the best suited for the industry going forward. I think. We'll see...'
+         be the best suited for the industry going forward. I think. We'll see...
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'The use of AI within the industry has left me feeling depressed and at times
+         The use of AI within the industry has left me feeling depressed and at times
          suicidal. I'm pretty sure I have autistic traits that maybe make coding and
          understanding systems easier. It's like a puzzle to solve and I enjoy that and
-         'feeling' as I refactor is part of that. I want to be close to the code. AI has
+         feeling' as I refactor is part of that. I want to be close to the code. AI has
          ruined that for me. I have friends who heavily use AI and it saddens me. I think
          the industry I knew and loved no longer exists and I don't know where I fit in
          that anymore. I haven't worked in 18 months. I used to have a CV that got me
          instant calls back but now there' nothing. Adapt or die they say. How true that
-         might be for me.'
+         might be for me.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...I maintain my sanity because I have connections outside of work. Being a
+         ...I maintain my sanity because I have connections outside of work. Being a
          software engineer is part of my identity, but not all of it. My spouse, my church,
-         volunteering all keep me grounded.'
+         volunteering all keep me grounded.
       </p>
    </blockquote>
 </details>
@@ -1763,24 +1763,24 @@ Alongside feeling AI is a threat to their identity as developers, some responden
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I used to make things because I enjoyed building them. Now I can make
+         I used to make things because I enjoyed building them. Now I can make
          more, and better things, but I am not the one building it. Lost any sense
-         of purpose in coding.'
+         of purpose in coding.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I'm a lead engineer. I feel like I did go through a short period where I was
+         I'm a lead engineer. I feel like I did go through a short period where I was
          pulling the slot machine lever and the output was really affecting my overall
          mood. When the output was bad I blamed myself and my own skill issues. But when
          the output was good I credited the model. Thankfully I realized this and
-         stepped back and I feel like I have a much healthier set up.'
+         stepped back and I feel like I have a much healthier set up.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'My company is forcing me to use AI, I don't want to use it because it's making
-         me a worse engineer - I no longer have any pride in what I build.'
+         My company is forcing me to use AI, I don't want to use it because it's making
+         me a worse engineer - I no longer have any pride in what I build.
       </p>
    </blockquote>
 </details>
@@ -1788,7 +1788,7 @@ Alongside feeling AI is a threat to their identity as developers, some responden
 
 Some felt this way despite being capable of more technical work with AI than without.
 
-> *'I miss coding. I miss the rush of solving a problem. I like that more technical ability is within my reach, but is it really "my' reach?'*
+> *'I miss coding. I miss the rush of solving a problem. I like that more technical ability is within my reach, but is it really “my” reach?'*
 
 Respondents also described *caring less* about AI-generated code and feeling *less attached* to it — both their own, and that created by others. Two respondents likened it to plastic: cheap to mass produce, comparably low quality, disposable, and with lasting effects on the environment.
 
@@ -1798,13 +1798,13 @@ Respondents also described *caring less* about AI-generated code and feeling *le
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I miss when I cared about my job and my craft. Or at least was mentally cared for.'
+         I miss when I cared about my job and my craft. Or at least was mentally cared for.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I think AI makes us care less about what we do as professionals and I think we
-         should take every chance to care about something that we do instead.'
+         I think AI makes us care less about what we do as professionals and I think we
+         should take every chance to care about something that we do instead.
       </p>
    </blockquote>
 </details>
@@ -1817,14 +1817,14 @@ This decline in care was often accompanied by a feeling of apathy or disinterest
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'In general I feel more relaxed compared to pre AI times. Nothing seems to matter
-         any more.'
+         In general I feel more relaxed compared to pre AI times. Nothing seems to matter
+         any more.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...having managers and designers adding slop to by day-to-day code makes me
-         care very little about my own contribution to products.'
+         ...having managers and designers adding slop to by day-to-day code makes me
+         care very little about my own contribution to products.
       </p>
    </blockquote>
 </details>
@@ -1835,25 +1835,25 @@ This could have knock-on effects for both developer well-being and performance. 
 
 Some respondents felt AI is accelerating a *shift in tech industry values*: away from collaboration, quality and craftsmanship, and towards production speed and profit. As one developer put it, their work no longer feels like engineering, but *‘the worst parts of startup culture amplified to the limit’*. Not only is this putting developers under pressure to be ever more productive, fuelling stress and burnout (see [section 1](#pressure-to-be-productive)), it is also leaving some developers questioning whether their values still align with those of their profession.
 
-> *‘Today I do not recognize the tech community anymore. Everywhere I look, it's been invaded by people obsessed with the business product side of technology, always looking to "ship" the next useless hype that will allow them to exit. I know there are still good folks out there, but it's getting harder to find them, and many of the ones I knew are falling into this trap. ... I'll be signing off soon ... I'll grieve the loss of something beautiful for a while, but I'm also hopeful about my future away from tech.'*
+> *‘Today I do not recognize the tech community anymore. Everywhere I look, it's been invaded by people obsessed with the business product side of technology, always looking to “ship” the next useless hype that will allow them to exit. I know there are still good folks out there, but it's getting harder to find them, and many of the ones I knew are falling into this trap. ... I'll be signing off soon ... I'll grieve the loss of something beautiful for a while, but I'm also hopeful about my future away from tech.'*
 
 <details>
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I don't feel like this is engineering, it's the worst parts of startup culture
-         amplified to the limit'
+         I don't feel like this is engineering, it's the worst parts of startup culture
+         amplified to the limit
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Now, after the initial wave of curiosity and excitement of using tools like
+         Now, after the initial wave of curiosity and excitement of using tools like
          Claude Code it has settled into a relationship where I am worried that my job
          is changing into something I don't enjoy so much. The creative problem solving
          and pride in and ownership of the code base feels like it's disappearing while
          productivity expectations are only increasing. This is made all the more
          deflating by some of the absolutely ghoulish things a lot of the silicon valley
-         types are saying and where their interests lie. It's a confusing time.'
+         types are saying and where their interests lie. It's a confusing time.
       </p>
    </blockquote>
 </details>
@@ -1862,7 +1862,7 @@ If AI is widening the gulf between the values of the tech industry, and the valu
 
 Additionally, the more *idealistic* one is, the greater the negative impact of value misalignment ([Leiter and Maslach, ibid.](https://pubmed.ncbi.nlm.nih.gov/10621016/)). This was also observable in our dataset; people who had strong ideals regarding code quality and the human value of their contributions were powerfully affected by this perceived shift in industry values.
 
-> *'...How can I share my excitement with people and say now "look at what I've built\!\! Isn't it beautiful?" about the thing I only barely participated in creation of? … How can I share something with people and ask them to give their attention to something of mine? When I have not even a faintest idea how it's working under the hood? What does it mean to create if creation doesn't imply effort anymore? Realistically everything just becomes about consumption and ownership. like "how can I own more? Who can own more projects? Who owns more resources?" These are the values now. How do I live with that?'*
+> *'...How can I share my excitement with people and say now “look at what I've built\!\! Isn't it beautiful?” about the thing I only barely participated in creation of? … How can I share something with people and ask them to give their attention to something of mine? When I have not even a faintest idea how it's working under the hood? What does it mean to create if creation doesn't imply effort anymore? Realistically everything just becomes about consumption and ownership. like “how can I own more? Who can own more projects? Who owns more resources?” These are the values now. How do I live with that?'*
 
 If AI is accelerating a culture shift in tech work towards quick profit rather than human value, the industry may be at risk of driving away some of its most idealistic and conscientious programmers.
 
@@ -1882,18 +1882,18 @@ Removing these sources of friction left some participants feeling *more creative
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'It continues to be a mixed bag. I have truly increased my productivity for both
+         It continues to be a mixed bag. I have truly increased my productivity for both
          work and OSS, especially in cranking out larger meatier features or generating
          architectural explainers for a given part of a system. Just in the last couple
          weeks I've been able to push forward on large-scale ideas I'd been kicking around
-         for months or years, and honestly would never have gotten to by hand.'
+         for months or years, and honestly would never have gotten to by hand.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...I do feel I'm coding much more in terms of that question, and more
+         ...I do feel I'm coding much more in terms of that question, and more
          than I would have without AI, but it's 99% because AI is exciting in ways
-         that makes me happy...'
+         that makes me happy...
       </p>
    </blockquote>
 </details>
@@ -1907,18 +1907,18 @@ This was often accompanied by a feeling of *increased confidence, ambition and d
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'My projects are now vastly more ambitious, and the number of prototype products
-         I'm creating is (literally) 40x - 50x what I was doing prior to AI.'
+         My projects are now vastly more ambitious, and the number of prototype products
+         I'm creating is (literally) 40x - 50x what I was doing prior to AI.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel both exhausted and happier. I have learned so much. I'm not a dev, but
+         I feel both exhausted and happier. I have learned so much. I'm not a dev, but
          in a matter of weeks I've learn about Git, GitHub, node, react, squad , design
          engineering and so much more. I'm not becoming an expert of course but feel so
          empowered that it's worth the few hours of sleep I lost. This give me so much
          tools to realize visions of product, tools, news uses or even the way I see the
-         future!'
+         future!
       </p>
    </blockquote>
 </details>
@@ -1935,32 +1935,32 @@ They also reported feeling *apathetic* and *less like creating* when confronted 
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I feel the demotivation in day to day work, only looking into 5-6
+         I feel the demotivation in day to day work, only looking into 5-6
          terminals everyday. Wait for it to finish, then next, and so on. It's
          wonderful that it tackles the heavy weight, but I feel like I have no
          purpose in my work. I feel like I don't bring any value. I have a lot
          of ideas on my head to be done for personal project or business idea
          but I never even started. But I already can imagine how I can build it
-         with AI. It's just pouring non-stop.'
+         with AI. It's just pouring non-stop.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'This is the first time in 20 years where I honestly feel depressed about
+         This is the first time in 20 years where I honestly feel depressed about
          our industry. I do a lot of gamedev on the side and it can feel so pointless
-         when people are (apparently) one shotting games on X.'
+         when people are (apparently) one shotting games on X.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel less motivated to work. That my skillset is less valuable and the
-         creative process is no longer there.'
+         I feel less motivated to work. That my skillset is less valuable and the
+         creative process is no longer there.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         ''I find myself hitting a wall feeling stagnant and uninspired at times,
-         with the thought "it will just be solved tomorrow, why bother".'
+         I find myself hitting a wall feeling stagnant and uninspired at times,
+         with the thought “it will just be solved tomorrow, why bother”.
       </p>
    </blockquote>
 </details>
@@ -1974,20 +1974,20 @@ Some described how, with AI, work had ceased to be intrinsically motivating (*i.
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I just used to enjoy coding, reading technical books. Now I don't even care
-         about my skills just want to get the job done and finish my work.'
+         I just used to enjoy coding, reading technical books. Now I don't even care
+         about my skills just want to get the job done and finish my work.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Some sort of purgatory is how I'd describe it. Am I making progress and
-         growing or just spinning wheels to keep a paycheck coming.'
+         Some sort of purgatory is how I'd describe it. Am I making progress and
+         growing or just spinning wheels to keep a paycheck coming.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'At the beginning of the Claude Code boom, I was 'one more prompt'-maxing.
-         Now burnt out and just doing enough to stay employed.'
+         At the beginning of the Claude Code boom, I was 'one more prompt'-maxing.
+         Now burnt out and just doing enough to stay employed.
       </p>
    </blockquote>
 </details>
@@ -2016,18 +2016,18 @@ Removing friction also had both positive and negative effects on learning and sk
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'AI has been a net positive for me. It made my job a lot easier and taught me
-         approaches I would have never discovered on my own'
+         AI has been a net positive for me. It made my job a lot easier and taught me
+         approaches I would have never discovered on my own
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel AI made coding feel accessible to me, as I take everything literally,
+         I feel AI made coding feel accessible to me, as I take everything literally,
          and often documentation or teaching material language is subjective or based on
          assumptions which is confusing to me (I think it is the ASD brain). With AI I can
          break everything down to it's simplest explanation. The danger is being misled by the
          AI with inauthentic information. It's like a tutor that always has time for you
-         but has early stages of Alzheimer's disease.'
+         but has early stages of Alzheimer's disease.
       </p>
    </blockquote>
 </details>
@@ -2040,30 +2040,30 @@ This was often credited to AI making it quicker and easier to find relevant info
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Best value from AI is replacement of searching stack overflow (getting past
-         simple blockers quickly).'
+         Best value from AI is replacement of searching stack overflow (getting past
+         simple blockers quickly).
       </p>
    </blockquote>
 </details>
 
 However, there was a sense among respondents that, while AI could help them develop a broader skillset and feel more confident working across unfamiliar domains, their learning was somewhat *superficial*, lacking in depth.
 
-> *'Picking up a lot more "skill areas" than I would've in the past e.g. as a mobile engineer I deal now with terraform, databases, cloud, web, high level system architecture. However, it doesn't mean I would be able to design system like these myself.'*
+> *'Picking up a lot more “skill areas” than I would've in the past e.g. as a mobile engineer I deal now with terraform, databases, cloud, web, high level system architecture. However, it doesn't mean I would be able to design system like these myself.'*
 
 <details>
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I have been able to learn a ton of things more, even if superficially.'
+         I have been able to learn a ton of things more, even if superficially.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...regarding skills: I would rather stay they are transforming, more
+         ...regarding skills: I would rather stay they are transforming, more
          judgement, decision making, code review. I also learn things, but not to
-         the same depth as before, because the agent can often fill that in, I "just"
+         the same depth as before, because the agent can often fill that in, I “just”
          need to be aware of all the concepts, have a good mental model of them, and
-         then be able to correctly judge the design and implementation.'
+         then be able to correctly judge the design and implementation.
       </p>
    </blockquote>
 </details>
@@ -2077,48 +2077,48 @@ The majority of respondents who discussed the impact of AI on learning felt it w
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I am a fresher and I graduated with a degree in Bioinformatics. I learned to
+         I am a fresher and I graduated with a degree in Bioinformatics. I learned to
          code during my master's. In college, it was easier for me to understand the f
          undamentals. But now, as I work in an internship, I feel like I can't learn
          anymore. I can't give myself time to write a new code because the pipeline needs
          to be up and running in like 2 days, the company actively encourages the use of
          AI to speed up the process. I love this field and what it's capable of producing,
-         but I can't stop thinking, "How long would I have taken to write this code without
-         AI? Do I even belong here if can't write a code like this on my own?". There was
-         always a gap between academia and industry but the gap seems so much bigger after AI.'
+         but I can't stop thinking, “How long would I have taken to write this code without
+         AI? Do I even belong here if can't write a code like this on my own?”. There was
+         always a gap between academia and industry but the gap seems so much bigger after AI.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I'm a junior dev and I'm finding it impossible to actually learn and improve
+         I'm a junior dev and I'm finding it impossible to actually learn and improve
          while keeping up with the other developers who also use AI. It makes me feel like
-         I'm retarded.'
+         I'm retarded.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'The fact that AI can feel like an slot machine is the scariest bit. I was
+         The fact that AI can feel like an slot machine is the scariest bit. I was
          trying to build something ... for a hackathon recently. Pressed for time, I
          started prompting. Instead of learning the library, I started prompting what
          I wanted based on shaders and examples. By the end of it, I was left with a
          facsimile of what I envisioned, a missed deadline, and no deeper knowledge of
-         the project I just built than what I'd skimmed from the code.'
+         the project I just built than what I'd skimmed from the code.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'AI has significantly changed the industry and my relation to programming in a
+         AI has significantly changed the industry and my relation to programming in a
          negative way, so much so that I have been considering a career transition which
          I've never had considered before. Before, we had a buffer between requirements
          and delivery, that made us absorb knowledge and context much better. Now it's
-         just impossible to keep up with it.'
+         just impossible to keep up with it.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I find that I am learning less, and getting tasks done quicker. But at the same
+         I find that I am learning less, and getting tasks done quicker. But at the same
          time getting fewer tasks done. Sometimes your 8 hour days is gone with prompting,
-         when in 2 days you could have done it and had new skills.'
+         when in 2 days you could have done it and had new skills.
       </p>
    </blockquote>
 </details>
@@ -2131,12 +2131,12 @@ Another contributing factor was that, given AI's capabilities, respondents were 
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'On the one hand I love the productivity. As an engineer I can steer AI the way I
+         On the one hand I love the productivity. As an engineer I can steer AI the way I
          want and produce stuff way faster. Take on big parts of features and build it. I
          can learn, I can ask it to challenge my (technical approaches which is great). On
          the other hand I feel the diminishing value of knowing or studying the nitty gritty
-         details, getting depressed with thoughts like "will this all still matter in 5-10
-         years?".'
+         details, getting depressed with thoughts like “will this all still matter in 5-10
+         years?”.
       </p>
    </blockquote>
 </details>
@@ -2149,43 +2149,43 @@ But most of all, respondents felt they were losing their skills because AI keeps
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'The field I once loved has now locked me into golden handcuffs. ... AI
+         The field I once loved has now locked me into golden handcuffs. ... AI
          short-circuits my learning path, which is a lot of hands-on trial-and-error.
          So anything I present that was written by AI is near impossible for me to
-         present or talk about confidently...'
+         present or talk about confidently...
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel it is becoming harder to focus, coding was like a brain exercise which
+         I feel it is becoming harder to focus, coding was like a brain exercise which
          has been replaced by these agents who are doing the heavy lifting. Finding
          solutions to a problem by going through dozen of stack overflow pages was another
-         brain exercise which is gone. I feel I am producing more but getting dumber.'
+         brain exercise which is gone. I feel I am producing more but getting dumber.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I've been programming since I was 14. I am 31 now. Brain rot is real and here to stay.'
+         I've been programming since I was 14. I am 31 now. Brain rot is real and here to stay.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I've started understanding the codebase less since I don't really need to with AI
-         which has caused some problems.'
+         I've started understanding the codebase less since I don't really need to with AI
+         which has caused some problems.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Sometimes I feel that my actual coding skills are degrading and I am getting
-         dumber. I am trying to force myself to do manual coding. It feels so good.'
+         Sometimes I feel that my actual coding skills are degrading and I am getting
+         dumber. I am trying to force myself to do manual coding. It feels so good.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I can feel my skills atrophy the more I use ai. I have to refresh my memory
+         I can feel my skills atrophy the more I use ai. I have to refresh my memory
          much more frequently and I feel just overall less aware of the state of any of
          my projects because of it. I don't look forward to work and I'm considering
-         walking away after 20 years in the profession.'
+         walking away after 20 years in the profession.
       </p>
    </blockquote>
 </details>
@@ -2198,35 +2198,35 @@ Moreover, using AI more made respondents less tolerant of the friction of gettin
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'The barrier to "hand it to the AI" is getting significantly lower, I find myself
+         The barrier to “hand it to the AI” is getting significantly lower, I find myself
          getting frequent headaches and feel as though I'm deskilling the more I'm forced
-         to use it.'
+         to use it.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I really see how using coding agents has changed my approach to coding. When I
-         rely too much on generated code, I become lazy about looking into issues manually.'
+         I really see how using coding agents has changed my approach to coding. When I
+         rely too much on generated code, I become lazy about looking into issues manually.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'AI has been instrumental in learning and growing as an engineer, but it does make
-         me a lot lazier.'
+         AI has been instrumental in learning and growing as an engineer, but it does make
+         me a lot lazier.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel an urge to offload all thinking to AI, which makes going into "deep focus"
-         mode harder and harder.'
+         I feel an urge to offload all thinking to AI, which makes going into “deep focus”
+         mode harder and harder.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I've been programming for a long time. I always really loved coding. On the one
+         I've been programming for a long time. I always really loved coding. On the one
          hand I do miss what coding used to be, but on the other it is genuinely exciting
          how much more I can do. It is a constant struggle to use it as a tool vs. a
-         substitute for thinking.'
+         substitute for thinking.
       </p>
    </blockquote>
 </details>
@@ -2235,33 +2235,33 @@ This temptation to use AI to sidestep friction, instead of grappling with proble
 
 The temptation to reach for an agent when stuck could also be reducing opportunities for developers to acquire **threshold concepts**. These are concepts that are troublesome to grasp, but when they are grasped, they irreversibly transform your understanding of a topic — like a missing piece of a puzzle that helps you connect the dots between the pieces of knowledge you already possess ([Meyer and Land, 2006](https://research-ebsco-com.eux.idm.oclc.org/c/ncuzv4/search/details/sgembv4fbj?request-context=plink&db=nlebk&db=nlabk)). Proposed examples in computer science include objection-orientation and pointer arithmetic in C ([Bousted et al., 2007](https://dl-acm-org.eux.idm.oclc.org/doi/pdf/10.1145/1227310.1227482); [McSkimming et al., 2023](https://ieeexplore-ieee-org.eux.idm.oclc.org/document/10343211)). Threshold concepts are associated with a rewarding 'ah-hah\!' moment where everything clicks. Respondents described experiencing this sensation less and less when working with agents instead of wrestling with troublesome problems directly. This raises the possibility that AI assistance disrupts the process of acquiring threshold concepts. Developers also found that it made work less rewarding, and less likely to lead to feelings of accomplishment.
 
-> *'I've been thinking about this for a while myself as a manager and how work \[can be\] motivating to people when they don't get the "I figured out the puzzle\!" dopamine hit we used to have. We definitely need studies on this.'*
+> *'I've been thinking about this for a while myself as a manager and how work \[can be\] motivating to people when they don't get the “I figured out the puzzle!” dopamine hit we used to have. We definitely need studies on this.'*
 
 <details>
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Coding aptitude feels depleted with an absence of the 'oh yeah' feeling of
+         Coding aptitude feels depleted with an absence of the 'oh yeah' feeling of
          actually working through a problem successfully. Replace that with a burden of
          output and FOMO related to keeping agents running as close to 24/7 is taxing us
-         in a less satisfying way than we are used to without the joy. :('
+         in a less satisfying way than we are used to without the joy. :(
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel increased pressure to deliver, feel like I understand less (so get more
+         I feel increased pressure to deliver, feel like I understand less (so get more
          reliant on the AI), and don't get the satisfaction I used to get from solving
-         problems with code.'
+         problems with code.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I find that I enjoy learning with AI, and I don't miss the grindy stressful
+         I find that I enjoy learning with AI, and I don't miss the grindy stressful
          aspects of coding, but overall agentic coding is not an enjoyable experience.
          I find myself less patient because I just want it to do the stuff, and hurry
          up already. And I twiddle my thumbs in the mean time or try to do multiple
          things at once. Not great. No flow like before. No breakthrough moments. Just
-         prompting again and again.'
+         prompting again and again.
       </p>
    </blockquote>
 </details>
@@ -2276,14 +2276,14 @@ Aware of the risk of deskilling, many developers tried to find ways of working w
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I consciously use AI to learn and extend my capabilities. I often get AI to review
+         I consciously use AI to learn and extend my capabilities. I often get AI to review
          my code and offer suggested improvements. I want to feel as if I'm growing and am
-         conscious of not letting AI just do everything.'
+         conscious of not letting AI just do everything.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'It's an extremely powerful tool but I don't believe in vibe-coding. The way
+         It's an extremely powerful tool but I don't believe in vibe-coding. The way
          I use it is to learn - AI can decompose and explain everything, can give sources,
          can provide some articles to read, so instead of asking AI to just implement
          some logic, you can ask what principles are behind some problem. AI is good for
@@ -2293,35 +2293,35 @@ Aware of the risk of deskilling, many developers tried to find ways of working w
          and, if you don't know how this solved by AI, you shouldn't use it. I just start
          learning from the generated code and ask questions why it works this way and until
          I fully understand this ... I won't keep this solution. In general, I'm not willing
-         to intentionally kill my skills with AI...'
+         to intentionally kill my skills with AI...
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'AI is, for me, a useful tool. I prefer to minimize the back and forth as
+         AI is, for me, a useful tool. I prefer to minimize the back and forth as
          much as possible, and I use it rarely and sparingly. I prefer to troubleshoot
          my own code and leave AI to just do the gruntwork of actually writing things
          up for me. But it's just a tool, and I use it sparingly enough that I rarely
          ever even run over my free Claude allotment. I have zero desire to get sucked
-         in and "explore" it.'
+         in and “explore” it.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I choose to use AI for collaboration rather than as code spout. So I still
+         I choose to use AI for collaboration rather than as code spout. So I still
          do the assessment of the problem, use AI for a chat session to organise/summarize
          brain dumps, and then write assisted code for my problems. I am not solving world
          problems, nor do I want to do things like that. All code that is produced makes
          sense to me, and where the chat goes off the rails I intervene. I am fortunate
-         that my job is still to code, not merely code reviewing. But there is less flow.'
+         that my job is still to code, not merely code reviewing. But there is less flow.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...If I was stepping back and just pulling the slot-machine wheel, I'd
+         ...If I was stepping back and just pulling the slot-machine wheel, I'd
          almost certainly be at risk of falling into a cognitive debt hole. But
-         it's kind of like it's always been—curious and disciplined mind was "always"
-         finding ways to use whatever the environment was to outsmart the environment...''
+         it's kind of like it's always been—curious and disciplined mind was “always”
+         finding ways to use whatever the environment was to outsmart the environment...
       </p>
    </blockquote>
 </details>
@@ -2334,60 +2334,60 @@ Others were unconcerned about their AI use leading to a loss of hand-coding skil
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Coding skills diminishing but software engineering skills increasing
+         Coding skills diminishing but software engineering skills increasing
          massively. I can do so many things the right way, that I couldn't have done
          before.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I don't think of my work as just "coding". There's a TON of decision
+         I don't think of my work as just “coding”. There's a TON of decision
          making prior/during coding that needs to happen and I feel like that's
          holding steady if not improving because I'm facing all the different
          options I get. And I usually continue to learn/dig behind the pieces of
-         code I don't understand. So "coding" alone, I do suppose may be rusting
+         code I don't understand. So “coding” alone, I do suppose may be rusting
          up even if just from lack of typing characters in. But again, this is
-         not necessarily a reflection of diminishing programming productivity/growth.'
+         not necessarily a reflection of diminishing programming productivity/growth.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'My excitement towards programming has decreased but my learning pace in
+         My excitement towards programming has decreased but my learning pace in
          terms of architecture has increased which means my excitement towards
-         trying out and building architectures has also increased.'
+         trying out and building architectures has also increased.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I think pure coding skills are softening but architecture skills are
-         going through the roof.'
+         I think pure coding skills are softening but architecture skills are
+         going through the roof.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'It's a love hate relationship. I can actively feel myself getting
+         It's a love hate relationship. I can actively feel myself getting
          worse at the actual coding and code review. But on the flip side, I'm
          enjoying seeing results faster, getting better at problem solving
          (in a different way), and shipping features and updates at 10x speeds.
-         It's a viscous cycle.'
+         It's a viscous cycle.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...regarding skills: I would rather stay they are transforming, more
+         ...regarding skills: I would rather stay they are transforming, more
          judgement, decision making, code review. I also learn things, but not to
-         the same depth as before, because the agent can often fill that in, I "just"
+         the same depth as before, because the agent can often fill that in, I “just”
          need to be aware of all the concepts, have a good mental model of them, and
-         then be able to correctly judge the design and implementation.'
+         then be able to correctly judge the design and implementation.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'As someone who runs my own company as well as a consulting company, AI has
+         As someone who runs my own company as well as a consulting company, AI has
          fundamentally changed how I work. I find that my expertise has moved a bit
          away from the metal and I'm more responsible for managing better full-stack
          practices that just weren't possible as a team of 1 before AI (full regression
-         tests, vulnerability scans, accessible UIs, custom CI/CD, etc.)...'
+         tests, vulnerability scans, accessible UIs, custom CI/CD, etc.)...
       </p>
    </blockquote>
 </details>
@@ -2411,35 +2411,35 @@ Syntax's survey on AI coding and mental health was driven in part by a concern t
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'AI is exhausting, it's the new "don't do drugs kids" ... "don't do AI kids".'
+         AI is exhausting, it's the new “don't do drugs kids” ... “don't do AI kids”.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I am so excited and hooked to the late night prompting.'
+         I am so excited and hooked to the late night prompting.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'It helps to know "when to stop": define what you want to push out in the
-         day and just keep background agents running to deliver the "little bits" at a
+         It helps to know “when to stop”: define what you want to push out in the
+         day and just keep background agents running to deliver the “little bits” at a
          regular clip. If you NEED inbox 0 and suffer from those completionist compulsions,
-         agents are like dangerous slot machines—the lack of "there, you're done now" means
-         you can keep going forever. You define "done." You are the only one who can say when
-         you've had enough.'
+         agents are like dangerous slot machines—the lack of “there, you're done now” means
+         you can keep going forever. You define “done.” You are the only one who can say when
+         you've had enough.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I am training myself to adjust to how AI impacts me, and am learning how to stop
+         I am training myself to adjust to how AI impacts me, and am learning how to stop
          and not necessarily to start as soon as I can. I could be checking Claude progress
-         on my phone now and a month ago I would have.'
+         on my phone now and a month ago I would have.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'For me, coding with agents feels more like an unhealthy addiction than a real
-         learning experience.'
+         For me, coding with agents feels more like an unhealthy addiction than a real
+         learning experience.
       </p>
    </blockquote>
 </details>
@@ -2452,20 +2452,20 @@ One reason for this seemed to be that AI makes it possible to build quickly, lea
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I miss the puzzle solving aspect of hand coding, but AI creates a different
+         I miss the puzzle solving aspect of hand coding, but AI creates a different
          kind of enjoyment in seeing how fast you can bring ideas to life. Although it
-         ends up feeling like a slot machine some days.'
+         ends up feeling like a slot machine some days.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I think the issue right now is most of us have had so many ideas and
+         I think the issue right now is most of us have had so many ideas and
          projects we've started and not finished or got sidetracked or even just
          have been thinking about for years and now we can build them quicker and
          easier and it's hard to stop. Personally I end up procrastinating everything
          else and just keep giving it things to do on these projects and ideas to
          bring them to life. By the time an agent finishes you have to write more
-         and explain more about the next tasks and then get it going again.'
+         and explain more about the next tasks and then get it going again.
       </p>
    </blockquote>
 </details>
@@ -2478,13 +2478,13 @@ Another reason respondents identified was the feeling that the desired output co
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'The 'one more time' idea on usage of AI is also accurate, like casino slots.'
+         The 'one more time' idea on usage of AI is also accurate, like casino slots.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Feel like I'm buying lottery tickets with my time and attention. But it's so
-         fun to build!'
+         Feel like I'm buying lottery tickets with my time and attention. But it's so
+         fun to build!
       </p>
    </blockquote>
 </details>
@@ -2499,9 +2499,9 @@ Developers' responses suggest that, owing to their stochastic nature, agents pro
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I stopped eating, sleeping, going out, it got to the point where I was
+         I stopped eating, sleeping, going out, it got to the point where I was
          so weak in my muscles that i could not walk, hardly being able to lift a
-         glass of water.'
+         glass of water.
       </p>
    </blockquote>
 </details>
@@ -2514,15 +2514,15 @@ Interestingly, a pattern could be discerned in some respondents' prompting behav
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'There was absolutely a feeling of AI mania when I first dipped into these tools,
-         it's subsided but it was an intense week'
+         There was absolutely a feeling of AI mania when I first dipped into these tools,
+         it's subsided but it was an intense week
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'When I started I gone 3 days sleepless almost.. like 10 hours of sleep in
+         When I started I gone 3 days sleepless almost.. like 10 hours of sleep in
          those 3 days and when I finished it didn't gave any satisfaction or sense of
-         achievement either'
+         achievement either
       </p>
    </blockquote>
 </details>
@@ -2539,16 +2539,16 @@ Working with agents and reviewing agent-generated code can be extremely **cognit
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         '...The content is very verbose and frankly exhausting to read. Personally I think
+         ...The content is very verbose and frankly exhausting to read. Personally I think
          this shift is damaging my mental health more than the push to produce an increasing
-         amount of code.'
+         amount of code.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...the mind cannot process such a large volume of information at high speed.
+         ...the mind cannot process such a large volume of information at high speed.
          Agents perform tasks, and you are operating multiple agents across parallel
-         work streams.'
+         work streams.
       </p>
    </blockquote>
 </details>
@@ -2561,51 +2561,51 @@ Additionally, several stated that they experience **flow** less when working wit
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I feel like I cant get in flow state anymore.'
+         I feel like I cant get in flow state anymore.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel significantly more drained mentally at the end of my day. I
+         I feel significantly more drained mentally at the end of my day. I
          think this is down to reduced time in coding flow state and increased
          abstract higher level thinking. The best analogy I can think of is that
          it feels like instead of painting a picture, I'm directing a robot to
-         paint a picture.'
+         paint a picture.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Now because I'm not entering that flow state, it's harder for me to
+         Now because I'm not entering that flow state, it's harder for me to
          know when to walk away because really I'm not using mental energy in
          particular to come up with solutions or code. I, similar to a lot of
          people in our industry, used to enjoy getting into the flow state,
          which I don't find happening anymore. Therefore I feel that my skills
-         are diminishing but also that the job isn't fun anymore...'
+         are diminishing but also that the job isn't fun anymore...
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I hate it from start. I never really liked talking with people,
+         I hate it from start. I never really liked talking with people,
          programming let me just flow and ignore others. You cannot flow with AI,
          you just wait for it or jump between multiple works. And it like
-         constantly talking to people, I could be manager if I liked that.'
+         constantly talking to people, I could be manager if I liked that.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I find that I enjoy learning with AI, and I don't miss the grindy
+         I find that I enjoy learning with AI, and I don't miss the grindy
          stressful aspects of coding, but overall agentic coding is not an
          enjoyable experience. I find myself less patient because I just
          want it to do the stuff, and hurry up already. And I twiddle my
          thumbs in the mean time or try to do multiple things at once. Not
          great. No flow like before. No breakthrough moments. Just prompting
-         again and again'
+         again and again
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Hard to get into flow state, which is the greatest joy. other than
-         that, this is fun.'
+         Hard to get into flow state, which is the greatest joy. other than
+         that, this is fun.
       </p>
    </blockquote>
 </details>
@@ -2618,9 +2618,9 @@ Unlike machines, humans cannot keep processing information non-stop without tiri
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         '...I've experienced heavy brain fog that makes me feel mentally impaired
+         ...I've experienced heavy brain fog that makes me feel mentally impaired
          sometimes after particularly high hallucination OR productivity sessions,
-         especially if I continue the pattern for days'
+         especially if I continue the pattern for days
       </p>
    </blockquote>
 </details>
@@ -2637,45 +2637,45 @@ With AI, respondents found themselves working on multiple tasks at the same time
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I'm often context switching and get overwhelmed more often due to that.'
+         I'm often context switching and get overwhelmed more often due to that.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'The fast pace switching between different tasks and projects is
+         The fast pace switching between different tasks and projects is
          really demanding on the power to focus. I have the feeling that my
          power to focus is decreasing rapidly in the last year of giga power
-         using agentic engineering.'
+         using agentic engineering.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'The context switching fucking sucks...'
+         The context switching fucking sucks...
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'The context switching between all the Claude sessions has increased
-         the stress level.'
+         The context switching between all the Claude sessions has increased
+         the stress level.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Context switching was always hard. Constantly switching between
-         tasks that require deep understanding is even more exhausting...'
+         Context switching was always hard. Constantly switching between
+         tasks that require deep understanding is even more exhausting...
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'In general feeling more comfortable exhausted through context
-         switching for keeping multiple agents working at different topics.'
+         In general feeling more comfortable exhausted through context
+         switching for keeping multiple agents working at different topics.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Less parallelization makes for a calmer mind. Just watching the
+         Less parallelization makes for a calmer mind. Just watching the
          agent rather than doing another task in parallel is definitely easier
-         on me. Faster coding agents (less wait) might help here.'
+         on me. Faster coding agents (less wait) might help here.
       </p>
    </blockquote>
 </details>
@@ -2684,19 +2684,19 @@ With AI, respondents found themselves working on multiple tasks at the same time
 
 Respondents discussed another interesting effect of AI on attention and focus; with AI, projects can feel easy to start, but hard to finish. Some described diminishing returns when using AI on a project, in which things progress rapidly at first, but the final hurdles take longer to surmount
 
-> *'...what I didn't realize at first was that these results were subject to serious diminishing returns... meaning that at first it seems like AI had the potential to "accomplish great things quickly", but the truth is more like AI has the potential to "start great things quickly".'*
+> *'...what I didn't realize at first was that these results were subject to serious diminishing returns... meaning that at first it seems like AI had the potential to “accomplish great things quickly”, but the truth is more like AI has the potential to “start great things quickly”.'*
 
 <details>
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'The process of going from 0 to 100% used to have a steady
+         The process of going from 0 to 100% used to have a steady
          (not necessarily linear) curve. This made it easier to estimate how
          much time I need to get to my goal. This dramatically changes,
          0 to say 80% can be done extremely quickly. You could expect the
          remaining 20% to be similarly paced, but it is not, it's way slower
          and sometimes hard to accurately predict. This can fuel the
-         "just one more prompt, I'm almost done" behavior.'
+         “just one more prompt, I'm almost done” behavior.
       </p>
    </blockquote>
 </details>
@@ -2709,16 +2709,16 @@ Others described losing focus as projects neared completion, struggling to know 
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'It feels like a never ending loop, you are iterating one task after another,
+         It feels like a never ending loop, you are iterating one task after another,
          and continuously pushing yourself harder, losing sleep and then wake up and
-         see what agent did, did it stop for some confirmation...'
+         see what agent did, did it stop for some confirmation...
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...I have an idea, I build it, then I just skip to next I am trying to stick
+         ...I have an idea, I build it, then I just skip to next I am trying to stick
          more to a few ideas and making sure to sharpen those ideas. I am struggle way
-         more mentally knowing that I just need to learn how to say no if that makes sense.'
+         more mentally knowing that I just need to learn how to say no if that makes sense.
       </p>
    </blockquote>
 </details>
@@ -2733,20 +2733,20 @@ There was also interesting discussion among respondents with ADHD about how AI i
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'It helps me organize things, research and similar things...'
+         It helps me organize things, research and similar things...
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Without AI I wouldn't be able to code at all, or hold a job.
+         Without AI I wouldn't be able to code at all, or hold a job.
          I'm more functional as an adult because of AI, i'm better at keeping
-         my commitments and have stronger executive function because of AI assistance.'
+         my commitments and have stronger executive function because of AI assistance.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'It's bad for every other aspect of my life but revolutionary for the work
-         I want to do. I have ADHD.'
+         It's bad for every other aspect of my life but revolutionary for the work
+         I want to do. I have ADHD.
       </p>
    </blockquote>
 </details>
@@ -2760,14 +2760,14 @@ _(For more on how AI can remove demotivating barriers, see [section 5](#friction
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'As someone who might have untreated ADHD or some other type of mental health
+         As someone who might have untreated ADHD or some other type of mental health
          issue where I can't start tasks easily/ruminate too much, I've found that coding
          agents really help me reduce the mental barrier to actually starting tasks and
-         getting them done. Work has gone from "research a bunch of stuff and eventually
+         getting them done. Work has gone from “research a bunch of stuff and eventually
          try to implement a POC but maybe there's still some info I don't have so I'll
          keep digging through docs until I can find the perfect solution, I can start on
-         the POC tomorrow, that's fine" in a constant loop to "just ask Claude to do a draft
-         and refine from there" and it's really helped a ton. I used to have pretty bad
+         the POC tomorrow, that's fine” in a constant loop to “just ask Claude to do a draft
+         and refine from there” and it's really helped a ton. I used to have pretty bad
          work anxiety because of how long I'd drag on tasks and feeling like I was too
          slow/too perfectionist, and I'd also get feedback from my managers that I need
          to just make a decision and move forward quicker because moving in any direction
@@ -2775,12 +2775,12 @@ _(For more on how AI can remove demotivating barriers, see [section 5](#friction
          terrified that next time I'd get fired, so I was always stressed and it didn't
          help me get stuff done, I just felt worse and worse. Coding agents have actually
          been a godsend because now the barrier to starting a task is just opening up a
-         chat window and saying "hey I need to do this this and this and here's the
-         limitations we have and here's a doc with something I think we can use" and
-         basically having "someone" to talk through all those things with me, help c
+         chat window and saying “hey I need to do this this and this and here's the
+         limitations we have and here's a doc with something I think we can use” and
+         basically having “someone” to talk through all those things with me, help c
          onsolidate all the info together and propose multiple solutions where I can
          visibly see all the tradeoffs at once and pick something from there, has really
-         been awesome for me.'
+         been awesome for me.
       </p>
    </blockquote>
 </details>
@@ -2793,19 +2793,19 @@ However, still others found that AI coding interfaced badly with their ADHD. The
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Maintaining focus between many concurrent contexts is my main challenge,
-         especially since I have ADHD.'
+         Maintaining focus between many concurrent contexts is my main challenge,
+         especially since I have ADHD.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I don't know how to describe this well, but I often wake up in the
+         I don't know how to describe this well, but I often wake up in the
          morning thinking about/visualizing myself writing a prompt to an AI about
          something I've been working on or thinking about. I think I'm probably
          undiagnosed ADHD and I've always had racing thoughts when waking up,
          but it just feels different lately, like my brain just wants to ask AI
          about everything instead of working through it myself or thinking about
-         anything critically.'
+         anything critically.
       </p>
    </blockquote>
 </details>
@@ -2830,36 +2830,36 @@ slack off you'll be laid off. Job market is also ruined, I have interviewed 7 co
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Job safety isn't thing anymore, at least I don't feel so.'
+         Job safety isn't thing anymore, at least I don't feel so.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I'm not losing sleep because I use AI too much, I am losing sleep
+         I'm not losing sleep because I use AI too much, I am losing sleep
          because I'm stressed out about staying employed. Not because I think AI
-         "is gunna take my job" but because AI will give an excuse to someone in
-         the boardroom to lay people off "because of AI".'
+         “is gunna take my job” but because AI will give an excuse to someone in
+         the boardroom to lay people off “because of AI”.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'We're only hiring seasoned/experienced contractors. AI seems to be replacing
-         junior hires'
+         We're only hiring seasoned/experienced contractors. AI seems to be replacing
+         junior hires
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I think this is, in aggregate, an awesome time to be a software
+         I think this is, in aggregate, an awesome time to be a software
          engineer, but I have serious doubts about if the industry needs the
          amount of SWE that it has right now. And I wonder what will happen
          once agents/models are truly cheap (for true, not subsidized) because
          either local models or they become commodities: how many SWE will loose
-         their jobs?'
+         their jobs?
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...'I'm terrified that one day I'm going to lose my job.'
+         ...I'm terrified that one day I'm going to lose my job.
       </p>
    </blockquote>
 </details>
@@ -2873,40 +2873,40 @@ Some feared being replaced — being made literally redundant by AI reaching
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'AI has made developers more interchangeable and has made it easier
-         for companies to replace us.'
+         AI has made developers more interchangeable and has made it easier
+         for companies to replace us.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'The fact that few months back, everyone said AI can do anything to,
+         The fact that few months back, everyone said AI can do anything to,
          you need to make a shit load of documentation and skill files for the
          models to understand is outright laughable. Instead of focusing on
          building the product now we are just writing documentation, in hopes
          that it will magically solve everything. And once the documentation is
-         done, people are getting fired.'
+         done, people are getting fired.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'We are in the transition phase where the overall quality gets worse
-         so we are more easily replaceable.'
+         We are in the transition phase where the overall quality gets worse
+         so we are more easily replaceable.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel like there's now a good potential to build something solo and
+         I feel like there's now a good potential to build something solo and
          advance my career, and I'm afraid that this window of opportunity will
          close (or worse, AI will take my job altogether). I just had a child
          and can't spend much time experimenting outside of my day job. That's
-         definitely a source of stress.'
+         definitely a source of stress.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'At my last job AI made me more productive and I liked it, but now that
+         At my last job AI made me more productive and I liked it, but now that
          I'm unemployed it is very nerve-racking, especially when managers are just
-         waiting for AGI to take all our jobs.'
+         waiting for AGI to take all our jobs.
       </p>
    </blockquote>
 </details>
@@ -2919,11 +2919,11 @@ Junior respondents in particular described struggling to skill up and demonstrat
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'The big one for me was the whole "if you don't learn it you'll be left behind"
+         The big one for me was the whole “if you don't learn it you'll be left behind”
          narrative. Instead of up-skilling at my own pace (which fit around the shifting
          context of home/family life), I suddenly found myself having to learn on top of
          work and family. Because if I didn't learn I wouldn't have the work. It's fuckin'
-         bonkers.'
+         bonkers.
       </p>
    </blockquote>
 </details>
@@ -2936,38 +2936,38 @@ More seasoned developers were also affected by job insecurity fears, describing 
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'The expectation of enhanced productivity gave me burnout, and other health issues.
+         The expectation of enhanced productivity gave me burnout, and other health issues.
          I'm really considering a sabbatical to take care of my health, but I'm worried things
          will be worse when I come back, specially considering layoffs and the overall state of
-         the world economy.'
+         the world economy.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I'm considering looking for different jobs, but my current job is very cushy
-         and I'm terrified of having to find a new job in this job market.'
+         I'm considering looking for different jobs, but my current job is very cushy
+         and I'm terrified of having to find a new job in this job market.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I don't want anything to do with 'AI', but I can't leave this job or else my
+         I don't want anything to do with 'AI', but I can't leave this job or else my
          family will lose health insurance and won't be able to pay our bills. This
-         productivity isn't worth the cost to our society or our future.'
+         productivity isn't worth the cost to our society or our future.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...now I am trapped here b/c I've spent my entire career honing these skills
+         ...now I am trapped here b/c I've spent my entire career honing these skills
          instead of doing anything else, no other job will pay me 200k a year, and my
          family depends on my paycheck to keep the lights on. Fuck AI, fuck this dumb
          ass industry and fuck all the spiritually-barren, megalomaniac little dickhead
-         nerds that run it.'
+         nerds that run it.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'More feeling a complete disconnect from work/programming, uninterested in how
-         it evolved to just prompting and stuck in this until I can retire (10-15 years).'
+         More feeling a complete disconnect from work/programming, uninterested in how
+         it evolved to just prompting and stuck in this until I can retire (10-15 years).
       </p>
    </blockquote>
 </details>
@@ -2984,22 +2984,22 @@ Several respondents reported having lost their job in AI-related layoffs. Others
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Something I don't see in the questions, but I feel very strongly, is the
+         Something I don't see in the questions, but I feel very strongly, is the
          unease many of us feel around the future of our craft. As someone with anxiety,
-         it has really affected my general mental health. I put "No Changes" for how i
+         it has really affected my general mental health. I put “No Changes” for how i
          t affects my sleep, as the question pertains to actually using AI for coding.
          From this perspective, I don't think it's affecting my sleep. But I can
          personally distinguish how using it affects me, versus how it's impacting
          the industry and career prospects. When thinking about the latter, THAT
          is negatively affecting my sleep, and it's been worse the last few months,
-         especially being unemployed.'
+         especially being unemployed.
       </p>
       <p>
-         '20 years hardcore systems developer, got laid off because corporation
+         20 years hardcore systems developer, got laid off because corporation
          wanted to fund AI data centers. Extreme anxiety, need to feed family,
          world has gone crazy. There is not a single post on LinkedIn that isn't
-         about "AI". Starting own company using AI means many years of no income.
-         Too risky this late in my career.'
+         about “AI”. Starting own company using AI means many years of no income.
+         Too risky this late in my career.
       </p>
    </blockquote>
 </details>
@@ -3016,9 +3016,9 @@ Another source of insecurity for respondents was the cost of using agents. Sever
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I'm a light user at the moment. I feel lots of pressure to produce more
+         I'm a light user at the moment. I feel lots of pressure to produce more
          since it's easier now than ever. I'm actively looking for and pursuing ways
-         to produce at a higher rate that falls within my monetary and physical means.'
+         to produce at a higher rate that falls within my monetary and physical means.
       </p>
    </blockquote>
 </details>
@@ -3031,10 +3031,10 @@ Adding to the anxiety, two respondents shared that, while they are pressured by 
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'My management knows I use AI and seems to expect more from me because of
+         My management knows I use AI and seems to expect more from me because of
          it. I've even had other employees' problems passed to me by them with
          comments like, 'Just ask your AI, we have a deadline to meet.' I personally
-         pay for the AI tools I use, so that adds more stress there too.'
+         pay for the AI tools I use, so that adds more stress there too.
       </p>
    </blockquote>
 </details>
@@ -3047,10 +3047,10 @@ This uncertainty about token and subscription prices contributed to **token anxi
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'The token limit our company provides is very low from where it started
+         The token limit our company provides is very low from where it started
          and now there is extra pressure in how to use it. Originally what meant
          to solve boring tasks has now become a precious thing that only needs to be
-         used for very important tasks.'
+         used for very important tasks.
       </p>
    </blockquote>
 </details>
@@ -3063,16 +3063,16 @@ Uncertainty about token prices also left some developers concerned about inequal
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'What makes it tiring is that AI influencers on social media talk with
+         What makes it tiring is that AI influencers on social media talk with
          high-end and most often, 'unlimited tokens', which maybe some (if not most)
-         of other engineers can't have.'
+         of other engineers can't have.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'The rising costs of AI tokens means the job market will eventually split
+         The rising costs of AI tokens means the job market will eventually split
          between companies that rely on AI-assisted programming to get work done
-         faster and the ones who don't because they can't afford it.'
+         faster and the ones who don't because they can't afford it.
       </p>
    </blockquote>
 </details>
@@ -3089,17 +3089,17 @@ For many respondents, the rise of AI coding was accompanied by a feeling of loss
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I feel a significant amount of pressure to produce more, knowing less
+         I feel a significant amount of pressure to produce more, knowing less
          about the overall architecture of our system, and it genuinely feels like
          we will create a problem somewhere in the system at some point that none
          of us will be able to solve because of it. Some days, the whole situation
          has me feeling like I need to stop programming and take up physical labor...
-         fully knowing how good I have it as a dev.'
+         fully knowing how good I have it as a dev.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I feel like the pressure is always on, because even if I choose
+         I feel like the pressure is always on, because even if I choose
          to slow down my coworkers seem to be always pushing PRs or
          reviewing other's PRs. PRs these days are 2000 lines and
          comments and descriptions are so verbose and there's an expectation
@@ -3111,7 +3111,7 @@ For many respondents, the rise of AI coding was accompanied by a feeling of loss
          written any code or actually debugged something, AI does it all.
          Everyone keeps talking about this and yet everyone feels the need to
          keep pushing through because the other option would be to lose the
-         job. It's a very scary situation.'
+         job. It's a very scary situation.
       </p>
    </blockquote>
 </details>
@@ -3125,37 +3125,37 @@ For some respondents, this anxiety around loss of control over their codebases w
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'We are losing sense of what we are developing, previously we used to
+         We are losing sense of what we are developing, previously we used to
          understand each line of the code, now you just know the flow, at times,
          you can not even figure, where is the code, because your focus is on building
          building... overall, I see a drastic change in expectations from management,
-         from peers. No sure where this whole thing will lead to.'
+         from peers. No sure where this whole thing will lead to.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'My team has dramatically lowered its coding standards over the past 6 months
+         My team has dramatically lowered its coding standards over the past 6 months
          and trusted more in Claude md files for standards enforcement. I no longer
          understand much at all about our codebase without asking Claude,
-         even though I understood it thoroughly 6 months ago.'
+         even though I understood it thoroughly 6 months ago.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Everyone seem to suddenly accept garbage work now where before it would have
-         been kicked back, super weird.'
+         Everyone seem to suddenly accept garbage work now where before it would have
+         been kicked back, super weird.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Wild to see/read how many people don't read their code that much, or at
-         least that's what it feels like.'
+         Wild to see/read how many people don't read their code that much, or at
+         least that's what it feels like.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Differences between seniors and juniors come down to reputation and
-         self confidence in shipping the code we all don't look at any more.'
+         Differences between seniors and juniors come down to reputation and
+         self confidence in shipping the code we all don't look at any more.
       </p>
    </blockquote>
 </details>
@@ -3169,7 +3169,7 @@ Roles with **ambiguous expectations**, and that leave employees feeling incompet
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Have been in the software industry professionally for 15 years. This
+         Have been in the software industry professionally for 15 years. This
          is the craziest thing I can recall. ...The pressure to perform is higher
          than it's ever been. People seem worn out. I feel worn out. The range
          of AI skeptics vs AI enthusiasts is vast, and the tensions between them
@@ -3180,7 +3180,7 @@ Roles with **ambiguous expectations**, and that leave employees feeling incompet
          We're pivoting with urgency and toil with no real direction at the end
          of the day. Never experienced anything quite like it. It's a mighty
          cocktail that I hope leads just to a hangover and fun memories and not
-         a fatal car crash wrecking many lives.'
+         a fatal car crash wrecking many lives.
       </p>
    </blockquote>
 </details>
@@ -3193,14 +3193,14 @@ For many, this problem of losing control over what is being built and why seemed
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I think the pressure from non tech team members has become outrageous.
+         I think the pressure from non tech team members has become outrageous.
          They read the loudest posts on Twitter and think everyone with a pulse
-         can now deliver scalable solutions at light speed.'
+         can now deliver scalable solutions at light speed.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'What concerns me is the pressure to increase velocity from leadership and
+         What concerns me is the pressure to increase velocity from leadership and
          the reduction in team size on projects. There is a justified push from
          boards/public/etc. to show some quantifiable ROI on the massive AI spend
          line items that have appeared over the last 18 months. There are still
@@ -3208,33 +3208,33 @@ For many, this problem of losing control over what is being built and why seemed
          from more tenured coworkers. Just as software engineers are parallelizing with
          multiple agents, I see companies parallelizing more work with smaller and
          smaller teams. There are similar coordination and alignment issues. And the
-         two multiply.'
+         two multiply.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'AI coding is changing the business of software delivery to a ridiculous
+         AI coding is changing the business of software delivery to a ridiculous
          degree. Likely not in a good way. ... Expectations are now completely
          unrealistic as we formed a new team to turn fantasy into a fully secure
          and shippable app within weeks. Huge amounts of stress, no oversight,
          just chuck it into the cloud and make it work. At least a third of the
          team set up to deliver have nothing to do cause it's already in whatever
          the AI produced. Little thought to debugging, monitoring or support but
-         still constant pressure. It's a shitshow'
+         still constant pressure. It's a shitshow
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...I am convinced that handing a bunch of middle-manager level engineers
+         ...I am convinced that handing a bunch of middle-manager level engineers
          AI tools, with no clear definitive plans, no clear definitive checks
          and balances, and no clear intended outcomes, is why Uber blasted through
          its AI budget in 4 months instead of 12 and Amazon cut off half of
-         engineering middle management from it....'
+         engineering middle management from it....
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'I've been in the industry for 13 years, I've never felt as hopeless as
+         I've been in the industry for 13 years, I've never felt as hopeless as
          I have in the past two years. I feel like AI has been a tool for senior
          leadership to become openly hostile to their employees. ... I actually
          ended up leaving the company as there was SO MUCH political infighting at
@@ -3243,47 +3243,47 @@ For many, this problem of losing control over what is being built and why seemed
          understood the code itself, they would go back to an AI to come up with
          a response. It got to a point where it was so bad that I took a job with
          a SEVERE pay cut but who genuinely seem to respect their engineers, but
-         even here they are leaning heavily into AI. '
+         even here they are leaning heavily into AI.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...the worst is, now leadership become more stupid. They just have insane
-         expectations.'
+         ...the worst is, now leadership become more stupid. They just have insane
+         expectations.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'It's especially frustrating when business leaders who haven't looked at
+         It's especially frustrating when business leaders who haven't looked at
          a line of code in their life are hyping it up constantly and asking people
-         what their "wow moments" have been with AI recently like it's all upside.
+         what their “wow moments” have been with AI recently like it's all upside.
          No mention of tradeoffs, no mention of inefficiencies from multitasking,
          scope creep, misunderstandings and arguments with the agent, etc. At least
          until the cost catches up and we start getting significantly limited again,
-         then I'm sure the narrative will shift.'
+         then I'm sure the narrative will shift.
       </p>
    </blockquote>
 </details>
 
 It was not uncommon for respondents to describe their bosses as in the grip of '**AI psychosis**', a metaphor that frames their expectations as delusional, rather than just a little out of touch. To make matters worse, some respondents felt that part of the dream management has for AI is to be able to get by with fewer employees.
 
-> *'I think it's more than the AI Psychosis, it's the CEO got the psychosis, promised unrealistic productivity outputs to our owner, and now is now threatening to fire engineers if they aren't able to deliver—worse, warning them the will not be able to find another job, once he fires them. I've never felt such a toxic loss of agency as this "Revolution."'*
+> *'I think it's more than the AI Psychosis, it's the CEO got the psychosis, promised unrealistic productivity outputs to our owner, and now is now threatening to fire engineers if they aren't able to deliver—worse, warning them the will not be able to find another job, once he fires them. I've never felt such a toxic loss of agency as this “Revolution.”'*
 
 <details>
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'Worst thing is the pressure from management to vibe code everything as
+         Worst thing is the pressure from management to vibe code everything as
          fast as possible and not read the code. AI as a tool is really cool, but
          management AI psychosis makes me thing about changing profession at least
-         once a week.'
+         once a week.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Unreasonable expectations from leadership. Total AI psychosis. Complete
+         Unreasonable expectations from leadership. Total AI psychosis. Complete
          misunderstanding and disregard of requirements management. All this while
-         claiming to have 20+ years of experience in project management.'
+         claiming to have 20+ years of experience in project management.
       </p>
    </blockquote>
 </details>
@@ -3302,11 +3302,11 @@ For some, the insecurity brought about by AI extended beyond its impact on their
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I've recently started calling agent-written code 'plastic'. It's
+         I've recently started calling agent-written code 'plastic'. It's
          overly abundant, generally low quality, can be created for pretty
          much any purpose, and it's horrible for the planet. It has its uses,
          but it's scaring me to see people building 'plastic skyscrapers' out
-         of AI slop. Usually you'd use something more structurally sound, right?'
+         of AI slop. Usually you'd use something more structurally sound, right?
       </p>
    </blockquote>
 </details>
@@ -3320,22 +3320,22 @@ Respondents worried about: the consequences for our infrastructure of building s
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I'm extremely conflicted on using AI morally but I cannot
+         I'm extremely conflicted on using AI morally but I cannot
          dispute the productivity gains, and it's for the sake of my
          career that I continue using it. Admittedly it has been a lot of
-         fun in ways I didn't expect, but it's been an internal dilemma.'
+         fun in ways I didn't expect, but it's been an internal dilemma.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'This productivity isn't worth the cost to our society or our future.'
+         This productivity isn't worth the cost to our society or our future.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         '...I haven't even started talking about the moral/ethical/environmental
+         ...I haven't even started talking about the moral/ethical/environmental
          implications of that stuff. I feel bad using AI and I don't want to keep
-         doing things this way. I'm tired, boss.'
+         doing things this way. I'm tired, boss.
       </p>
    </blockquote>
 </details>
@@ -3353,9 +3353,9 @@ Respondents sometimes described their strategies for facing up to the uncertaint
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I don't think we should worry about skills diminishing. If a skill truly
+         I don't think we should worry about skills diminishing. If a skill truly
          matters, it won't stop mattering. If we find that a skill no longer impacts
-         outcomes at all, then perhaps it didn't matter in the first place.'
+         outcomes at all, then perhaps it didn't matter in the first place.
       </p>
    </blockquote>
 </details>
@@ -3368,7 +3368,7 @@ Some had a hopeful, '*wait and see*' attitude, concluding that it's too early to
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I hope that it gets better.'
+         I hope that it gets better.
       </p>
    </blockquote>
 </details>
@@ -3381,13 +3381,13 @@ Some tried to focus on the positives, while at the same time allowing themselves
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'AI pretty much destroyed my previous business which was the hardest part
+         AI pretty much destroyed my previous business which was the hardest part
          for me. I went through a period of intense mourning where I resented AI,
          but have now embraced it to my advantage. I still hold some of that resentment,
          but realise holding on to the past is worse. A positive is that I can now
          use AI to earn twice as much, in half the time. I've picked up several
          new hobbies and spend more time with family, sleep better and generally
-         have more energy.'
+         have more energy.
       </p>
    </blockquote>
 </details>
@@ -3400,18 +3400,18 @@ Several emphasised the value of staying curious and alert for new opportunities 
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         '...Code is now cheap (to create at least). Now the focus is on
+         ...Code is now cheap (to create at least). Now the focus is on
          architecture, security, and taste over time. The people who are able
          to adapt to this newest abstraction layer will be the best suited for
-         the industry going forward. I think. We'll see...'
+         the industry going forward. I think. We'll see...
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'It's odd. I feel like the cognitive load is higher with AI for sure, and some
+         It's odd. I feel like the cognitive load is higher with AI for sure, and some
          of the 'joy of coding' is gone, but it does open the door for different
          possibilities, so it's not all bad. If anything, the way individual companies
-         rely on AI is most of the issue with it. It is a tool.'
+         rely on AI is most of the issue with it. It is a tool.
       </p>
    </blockquote>
 </details>
@@ -3424,22 +3424,22 @@ Finally, people who had worked in software for a long time took comfort from the
    <summary>More quotes</summary>
    <blockquote>
       <p>
-         'I've adapted many times over my 34 year career. I see the value of AI
+         I've adapted many times over my 34 year career. I see the value of AI
          in my work, but I was quick to remember there are no silver bullets. AI
          is just going to settle in to being yet another tool in my toolbox.
-         Sometimes I learn cool new things. But other times I'm saying, "dude,
-         what are you thinking?".'
+         Sometimes I learn cool new things. But other times I'm saying, “dude,
+         what are you thinking?”.
       </p>
    </blockquote>
    <blockquote>
       <p>
-         'Very experienced developer here. To some degree, this is "just another
-         tool". Yes it changes what programming looks like - so did high level
+         Very experienced developer here. To some degree, this is “just another
+         tool”. Yes it changes what programming looks like - so did high level
          languages, the web, FP, etc. It also feels like this is different.
          One thing I spend time on these days is the meta-work -- refining my
          strategy of working with AI to improve efficiency or proficiency ...
          I think that is part of what keeps us sharp and in control as top
-         developers. Don't just use the tools, write the tools!'
+         developers. Don't just use the tools, write the tools!
       </p>
    </blockquote>
 </details>
