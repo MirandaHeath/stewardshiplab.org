@@ -2,7 +2,7 @@
 import FoundationsTable from './FoundationsTable.vue';
 import { getPropublicaInfo } from '../utils/propublica.ts';
 
-const allOrgs = await getPropublicaInfo();
+const allOrgs = (await getPropublicaInfo()).filter((d) => d.name.length > 0);
 ---
 
 <div>

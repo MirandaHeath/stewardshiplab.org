@@ -97,26 +97,30 @@ export async function extractPropublicaInfo(id, pageBody, targetYears): Org {
   };
 }
 
+function sleep(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
 export async function getPropublicaInfo(): Org {
   let results = [];
-  const queue = ORG_IDS.map((orgId, index) => ({ orgId, index }));
-  // ProPublica resets connections under high concurrency.
-  const workers = Array.from({ length: 4 }, async () => {
-    for (let item = queue.shift(); item; item = queue.shift()) {
-      const url = URL_PREFIX_PROPUBLICA_ORG + item.orgId;
-      try {
-        const response = await fetch(url, {
-          headers: { accept: 'text/html' },
-          retry: 3,
-          retryDelay: 1000,
-        });
-        const pageBody = await response.text();
-        results[item.index] = await extractPropublicaInfo(item.orgId, pageBody, DISPLAY_YEARS);
-      } catch (err) {
-        console.warn(`Could not fetch data for org ${item.orgId}; removing this org`, err);
-      }
+  for (const orgId of ORG_IDS) {
+    const url = URL_PREFIX_PROPUBLICA_ORG + orgId;
+    try {
+      const response = await fetch(url, {
+        headers: {
+          accept: 'text/html',
+          'user-agent': 'stewardshiplab.org',
+        },
+        retry: 3,
+        retryDelay: 3000,
+      });
+      await sleep(50);
+      const pageBody = await response.text();
+      const orgInfo = await extractPropublicaInfo(orgId, pageBody, DISPLAY_YEARS);
+      results.push(orgInfo);
+    } catch (err) {
+      console.warn(`Could not fetch data for org ${orgId}; removing this org`, err);
     }
-  });
-  await Promise.all(workers);
-  return results.filter(d => d);
+  }
+  return results;
 }
